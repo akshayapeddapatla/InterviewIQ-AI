@@ -1,0 +1,703 @@
+[
+  {
+    "id": 1,
+    "topic": "Introduction",
+    "difficulty": "easy",
+    "question": "What is Java?",
+    "expected_answer": "Java is a high-level, object-oriented, platform-independent programming language that follows the 'Write Once, Run Anywhere' principle using the Java Virtual Machine (JVM).",
+    "keywords": [
+      "object-oriented",
+      "platform independent",
+      "JVM",
+      "WORA",
+      "Java"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Features",
+    "difficulty": "easy",
+    "question": "What are the main features of Java?",
+    "expected_answer": "Java is object-oriented, platform-independent, secure, robust, multithreaded, portable, architecture-neutral, and supports automatic garbage collection.",
+    "keywords": [
+      "platform independent",
+      "secure",
+      "robust",
+      "multithreading",
+      "garbage collection"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "JVM",
+    "difficulty": "easy",
+    "question": "What is JVM?",
+    "expected_answer": "JVM (Java Virtual Machine) is responsible for executing Java bytecode and enables Java programs to run on different platforms.",
+    "keywords": [
+      "JVM",
+      "bytecode",
+      "execution",
+      "platform",
+      "virtual machine"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "JDK vs JRE",
+    "difficulty": "easy",
+    "question": "What is the difference between JDK, JRE, and JVM?",
+    "expected_answer": "JDK contains development tools, JRE provides the runtime environment, and JVM executes Java bytecode.",
+    "keywords": [
+      "JDK",
+      "JRE",
+      "JVM",
+      "development",
+      "runtime"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Variables",
+    "difficulty": "easy",
+    "question": "What are the different types of variables in Java?",
+    "expected_answer": "Java has local variables, instance variables, and static (class) variables.",
+    "keywords": [
+      "local",
+      "instance",
+      "static",
+      "variables",
+      "class"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "question": "What are primitive data types in Java?",
+    "expected_answer": "The primitive data types are byte, short, int, long, float, double, char, and boolean.",
+    "keywords": [
+      "int",
+      "double",
+      "char",
+      "boolean",
+      "primitive"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "OOP",
+    "difficulty": "easy",
+    "question": "What are the four pillars of Object-Oriented Programming?",
+    "expected_answer": "The four pillars are Encapsulation, Inheritance, Polymorphism, and Abstraction.",
+    "keywords": [
+      "encapsulation",
+      "inheritance",
+      "polymorphism",
+      "abstraction",
+      "OOP"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Class and Object",
+    "difficulty": "easy",
+    "question": "What is the difference between a class and an object?",
+    "expected_answer": "A class is a blueprint, while an object is an instance of that class.",
+    "keywords": [
+      "class",
+      "object",
+      "instance",
+      "blueprint",
+      "OOP"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Constructors",
+    "difficulty": "easy",
+    "question": "What is a constructor in Java?",
+    "expected_answer": "A constructor is a special method that initializes an object and has the same name as the class.",
+    "keywords": [
+      "constructor",
+      "initialization",
+      "object",
+      "class",
+      "new"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Inheritance",
+    "difficulty": "easy",
+    "question": "What is inheritance?",
+    "expected_answer": "Inheritance allows one class to acquire the properties and methods of another class using the extends keyword.",
+    "keywords": [
+      "inheritance",
+      "extends",
+      "parent",
+      "child",
+      "reuse"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Polymorphism",
+    "difficulty": "medium",
+    "question": "What is polymorphism in Java?",
+    "expected_answer": "Polymorphism allows one interface to represent different underlying forms through method overloading and method overriding.",
+    "keywords": [
+      "polymorphism",
+      "overloading",
+      "overriding",
+      "runtime",
+      "compile time"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Abstraction",
+    "difficulty": "medium",
+    "question": "What is abstraction?",
+    "expected_answer": "Abstraction hides implementation details and exposes only essential functionality using abstract classes and interfaces.",
+    "keywords": [
+      "abstraction",
+      "abstract class",
+      "interface",
+      "implementation",
+      "OOP"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Encapsulation",
+    "difficulty": "medium",
+    "question": "What is encapsulation?",
+    "expected_answer": "Encapsulation is the process of wrapping data and methods into a single unit while restricting direct access using access modifiers.",
+    "keywords": [
+      "encapsulation",
+      "private",
+      "getter",
+      "setter",
+      "data hiding"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Access Modifiers",
+    "difficulty": "easy",
+    "question": "What are access modifiers in Java?",
+    "expected_answer": "Java provides public, private, protected, and default access modifiers to control accessibility.",
+    "keywords": [
+      "public",
+      "private",
+      "protected",
+      "default",
+      "access"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Static",
+    "difficulty": "medium",
+    "question": "What is the static keyword in Java?",
+    "expected_answer": "The static keyword belongs to the class rather than objects and is used for variables, methods, blocks, and nested classes.",
+    "keywords": [
+      "static",
+      "class",
+      "method",
+      "variable",
+      "memory"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Final",
+    "difficulty": "medium",
+    "question": "What is the final keyword?",
+    "expected_answer": "The final keyword prevents modification. A final variable cannot be reassigned, a final method cannot be overridden, and a final class cannot be inherited.",
+    "keywords": [
+      "final",
+      "constant",
+      "override",
+      "inherit",
+      "class"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Strings",
+    "difficulty": "medium",
+    "question": "What is the difference between String, StringBuilder, and StringBuffer?",
+    "expected_answer": "String is immutable, StringBuilder is mutable and not thread-safe, while StringBuffer is mutable and thread-safe.",
+    "keywords": [
+      "String",
+      "StringBuilder",
+      "StringBuffer",
+      "immutable",
+      "mutable"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Exception Handling",
+    "difficulty": "medium",
+    "question": "What is exception handling in Java?",
+    "expected_answer": "Exception handling manages runtime errors using try, catch, finally, throw, and throws.",
+    "keywords": [
+      "try",
+      "catch",
+      "finally",
+      "throw",
+      "throws"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Collections",
+    "difficulty": "medium",
+    "question": "What is the Java Collection Framework?",
+    "expected_answer": "The Collection Framework provides interfaces and classes such as List, Set, Queue, and Map for storing and manipulating groups of objects.",
+    "keywords": [
+      "Collection",
+      "List",
+      "Set",
+      "Queue",
+      "Map"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "ArrayList",
+    "difficulty": "medium",
+    "question": "What is the difference between ArrayList and LinkedList?",
+    "expected_answer": "ArrayList uses a dynamic array and provides faster random access, whereas LinkedList uses a doubly linked list and is efficient for insertions and deletions.",
+    "keywords": [
+      "ArrayList",
+      "LinkedList",
+      "List",
+      "dynamic array",
+      "linked list"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "HashMap",
+    "difficulty": "medium",
+    "question": "What is the difference between HashMap and Hashtable?",
+    "expected_answer": "HashMap is not synchronized and allows one null key, while Hashtable is synchronized and does not allow null keys or values.",
+    "keywords": [
+      "HashMap",
+      "Hashtable",
+      "synchronized",
+      "null",
+      "Map"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Multithreading",
+    "difficulty": "hard",
+    "question": "What is multithreading in Java?",
+    "expected_answer": "Multithreading allows multiple threads to execute concurrently, improving application performance and responsiveness.",
+    "keywords": [
+      "thread",
+      "multithreading",
+      "concurrency",
+      "parallel",
+      "Runnable"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Synchronization",
+    "difficulty": "hard",
+    "question": "What is synchronization in Java?",
+    "expected_answer": "Synchronization controls access to shared resources so that only one thread can execute a critical section at a time.",
+    "keywords": [
+      "synchronization",
+      "thread",
+      "lock",
+      "critical section",
+      "shared resource"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Garbage Collection",
+    "difficulty": "hard",
+    "question": "What is garbage collection in Java?",
+    "expected_answer": "Garbage collection automatically removes objects that are no longer referenced, freeing heap memory.",
+    "keywords": [
+      "garbage collection",
+      "heap",
+      "memory",
+      "JVM",
+      "GC"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Java 8",
+    "difficulty": "hard",
+    "question": "What are the major features introduced in Java 8?",
+    "expected_answer": "Java 8 introduced Lambda Expressions, Stream API, Functional Interfaces, Method References, Optional, and the new Date-Time API.",
+    "keywords": [
+      "lambda",
+      "stream",
+      "optional",
+      "functional interface",
+      "Java 8"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Interfaces",
+    "difficulty": "medium",
+    "question": "What is an interface in Java?",
+    "expected_answer": "An interface is a blueprint that defines abstract methods and constants. It supports abstraction and multiple inheritance.",
+    "keywords": [
+      "interface",
+      "abstraction",
+      "implements",
+      "multiple inheritance",
+      "methods"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Abstract Class",
+    "difficulty": "medium",
+    "question": "What is the difference between an abstract class and an interface?",
+    "expected_answer": "An abstract class can contain both abstract and concrete methods with instance variables, whereas an interface primarily defines a contract and supports multiple inheritance.",
+    "keywords": [
+      "abstract class",
+      "interface",
+      "inheritance",
+      "abstraction",
+      "methods"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Comparable",
+    "difficulty": "medium",
+    "question": "What is the difference between Comparable and Comparator?",
+    "expected_answer": "Comparable provides natural ordering using compareTo(), while Comparator provides custom ordering using compare().",
+    "keywords": [
+      "Comparable",
+      "Comparator",
+      "compareTo",
+      "compare",
+      "sorting"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Object Class",
+    "difficulty": "medium",
+    "question": "What is the difference between equals() and == in Java?",
+    "expected_answer": "The == operator compares object references, whereas equals() compares object contents when overridden.",
+    "keywords": [
+      "equals",
+      "==",
+      "reference",
+      "object",
+      "comparison"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "HashCode",
+    "difficulty": "medium",
+    "question": "Why should equals() and hashCode() be overridden together?",
+    "expected_answer": "Objects that are equal must have the same hash code to ensure correct behavior in hash-based collections.",
+    "keywords": [
+      "equals",
+      "hashCode",
+      "HashMap",
+      "collections",
+      "contract"
+    ]
+  },
+  {
+    "id": 31,
+    "topic": "HashMap",
+    "difficulty": "hard",
+    "question": "How does HashMap work internally?",
+    "expected_answer": "HashMap stores key-value pairs using buckets based on hash codes. Collisions are handled using linked lists or balanced trees.",
+    "keywords": [
+      "HashMap",
+      "hashing",
+      "bucket",
+      "collision",
+      "tree"
+    ]
+  },
+  {
+    "id": 32,
+    "topic": "Collections",
+    "difficulty": "medium",
+    "question": "What is the difference between HashSet and TreeSet?",
+    "expected_answer": "HashSet stores unique elements without ordering, whereas TreeSet stores unique elements in sorted order.",
+    "keywords": [
+      "HashSet",
+      "TreeSet",
+      "sorting",
+      "unique",
+      "Set"
+    ]
+  },
+  {
+    "id": 33,
+    "topic": "Collections",
+    "difficulty": "medium",
+    "question": "What is the difference between HashMap and TreeMap?",
+    "expected_answer": "HashMap stores entries without ordering, while TreeMap maintains keys in sorted order.",
+    "keywords": [
+      "HashMap",
+      "TreeMap",
+      "sorting",
+      "Map",
+      "keys"
+    ]
+  },
+  {
+    "id": 34,
+    "topic": "Collections",
+    "difficulty": "hard",
+    "question": "What is ConcurrentHashMap?",
+    "expected_answer": "ConcurrentHashMap is a thread-safe implementation of Map that allows concurrent read and write operations with better performance than Hashtable.",
+    "keywords": [
+      "ConcurrentHashMap",
+      "thread-safe",
+      "Map",
+      "concurrency",
+      "performance"
+    ]
+  },
+  {
+    "id": 35,
+    "topic": "Java 8",
+    "difficulty": "medium",
+    "question": "What is a functional interface?",
+    "expected_answer": "A functional interface contains exactly one abstract method and can be implemented using lambda expressions.",
+    "keywords": [
+      "functional interface",
+      "lambda",
+      "@FunctionalInterface",
+      "SAM",
+      "Java 8"
+    ]
+  },
+  {
+    "id": 36,
+    "topic": "Java 8",
+    "difficulty": "medium",
+    "question": "What are lambda expressions?",
+    "expected_answer": "Lambda expressions provide a concise way to represent anonymous functions and simplify functional programming.",
+    "keywords": [
+      "lambda",
+      "anonymous function",
+      "Java 8",
+      "functional programming",
+      "expression"
+    ]
+  },
+  {
+    "id": 37,
+    "topic": "Streams",
+    "difficulty": "hard",
+    "question": "What is the Stream API in Java?",
+    "expected_answer": "The Stream API processes collections using functional-style operations such as filter, map, sorted, and collect.",
+    "keywords": [
+      "Stream API",
+      "filter",
+      "map",
+      "collect",
+      "Java 8"
+    ]
+  },
+  {
+    "id": 38,
+    "topic": "Optional",
+    "difficulty": "medium",
+    "question": "What is Optional in Java 8?",
+    "expected_answer": "Optional is a container object used to avoid NullPointerException by representing optional values.",
+    "keywords": [
+      "Optional",
+      "null",
+      "Java 8",
+      "NullPointerException",
+      "optional value"
+    ]
+  },
+  {
+    "id": 39,
+    "topic": "JDBC",
+    "difficulty": "medium",
+    "question": "What is JDBC?",
+    "expected_answer": "JDBC (Java Database Connectivity) is an API used to connect Java applications with relational databases.",
+    "keywords": [
+      "JDBC",
+      "database",
+      "connection",
+      "SQL",
+      "driver"
+    ]
+  },
+  {
+    "id": 40,
+    "topic": "Serialization",
+    "difficulty": "hard",
+    "question": "What is serialization in Java?",
+    "expected_answer": "Serialization converts an object into a byte stream so it can be stored or transmitted. Deserialization reconstructs the object.",
+    "keywords": [
+      "serialization",
+      "deserialization",
+      "Serializable",
+      "byte stream",
+      "object"
+    ]
+  },
+  {
+    "id": 41,
+    "topic": "Reflection",
+    "difficulty": "hard",
+    "question": "What is Reflection API?",
+    "expected_answer": "Reflection allows inspection and modification of classes, methods, constructors, and fields at runtime.",
+    "keywords": [
+      "reflection",
+      "runtime",
+      "Class",
+      "Method",
+      "Field"
+    ]
+  },
+  {
+    "id": 42,
+    "topic": "Annotations",
+    "difficulty": "medium",
+    "question": "What are annotations in Java?",
+    "expected_answer": "Annotations provide metadata about classes, methods, fields, and parameters for the compiler or runtime.",
+    "keywords": [
+      "annotations",
+      "@Override",
+      "@Deprecated",
+      "metadata",
+      "compiler"
+    ]
+  },
+  {
+    "id": 43,
+    "topic": "Executor Framework",
+    "difficulty": "hard",
+    "question": "What is the Executor Framework?",
+    "expected_answer": "The Executor Framework manages thread execution using thread pools, improving performance and resource management.",
+    "keywords": [
+      "Executor",
+      "thread pool",
+      "ExecutorService",
+      "Callable",
+      "Future"
+    ]
+  },
+  {
+    "id": 44,
+    "topic": "Deadlock",
+    "difficulty": "hard",
+    "question": "What is deadlock in Java?",
+    "expected_answer": "Deadlock occurs when two or more threads wait indefinitely for each other to release resources.",
+    "keywords": [
+      "deadlock",
+      "threads",
+      "synchronization",
+      "lock",
+      "resource"
+    ]
+  },
+  {
+    "id": 45,
+    "topic": "Memory",
+    "difficulty": "hard",
+    "question": "Explain Heap Memory and Stack Memory in Java.",
+    "expected_answer": "Heap stores objects and instance variables, while Stack stores method calls, local variables, and execution frames.",
+    "keywords": [
+      "heap",
+      "stack",
+      "memory",
+      "objects",
+      "local variables"
+    ]
+  },
+  {
+    "id": 46,
+    "topic": "Spring Boot",
+    "difficulty": "medium",
+    "question": "What is Spring Boot?",
+    "expected_answer": "Spring Boot is a Java framework that simplifies the development of standalone, production-ready Spring applications using auto-configuration and embedded servers.",
+    "keywords": [
+      "Spring Boot",
+      "Spring",
+      "auto configuration",
+      "embedded server",
+      "framework"
+    ]
+  },
+  {
+    "id": 47,
+    "topic": "REST API",
+    "difficulty": "medium",
+    "question": "What is a REST API in Java?",
+    "expected_answer": "A REST API exposes resources over HTTP using methods such as GET, POST, PUT, DELETE, and PATCH.",
+    "keywords": [
+      "REST",
+      "HTTP",
+      "GET",
+      "POST",
+      "API"
+    ]
+  },
+  {
+    "id": 48,
+    "topic": "Best Practices",
+    "difficulty": "medium",
+    "question": "What are some Java coding best practices?",
+    "expected_answer": "Follow naming conventions, write modular code, use meaningful variable names, handle exceptions properly, and follow SOLID principles.",
+    "keywords": [
+      "best practices",
+      "SOLID",
+      "clean code",
+      "exception handling",
+      "modular"
+    ]
+  },
+  {
+    "id": 49,
+    "topic": "Performance",
+    "difficulty": "hard",
+    "question": "How would you optimize the performance of a Java application?",
+    "expected_answer": "Optimize algorithms, reduce object creation, use efficient collections, tune the JVM, profile the application, and optimize database interactions.",
+    "keywords": [
+      "performance",
+      "JVM",
+      "profiling",
+      "optimization",
+      "collections"
+    ]
+  },
+  {
+    "id": 50,
+    "topic": "Coding Scenario",
+    "difficulty": "hard",
+    "question": "Describe a challenging Java project you worked on and explain how you solved the main technical problem.",
+    "expected_answer": "Explain the project context, the technical challenge, your approach, the technologies used, and the final outcome using the STAR method.",
+    "keywords": [
+      "project",
+      "problem solving",
+      "STAR",
+      "Java",
+      "technical challenge"
+    ]
+  }
+
+]

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Interview Setup
+
+</title>
+
+<link rel="icon"
+href="assets/logo.png">
+
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/toast.css">
+<link
+rel="stylesheet"
+href="css/style.css">
+
+<link
+rel="stylesheet"
+href="css/setup.css">
+
+</head>
+
+<body>
+
+<div class="setup-page">
+
+<div class="setup-card">
+
+<!-- Logo -->
+
+<div class="logo">
+
+<img
+src="assets/logo.png"
+alt="logo">
+
+<h1>
+
+InterviewIQ-AI
+
+</h1>
+
+</div>
+
+<h2>
+
+Start Your AI Interview
+
+</h2>
+
+<p>
+
+Fill the interview details below to begin.
+
+</p>
+
+<form
+id="setupForm">
+
+<!-- Candidate -->
+
+<div class="input-group">
+
+<label>
+
+Candidate Name
+
+</label>
+
+<input
+
+type="text"
+
+id="candidateName"
+
+placeholder="Enter your full name"
+
+required>
+
+</div>
+
+<!-- Role -->
+
+<div class="input-group">
+
+<label>
+
+Role
+
+</label>
+
+<select
+id="role"
+required>
+
+<option
+value=""
+selected
+disabled>
+
+Select Your Role
+
+</option>
+
+<option
+value="python_developer">
+
+Python Developer
+
+</option>
+
+<option
+value="java_developer">
+
+Java Developer
+
+</option>
+
+<option
+value="fullstack_developer">
+
+Full Stack Developer
+
+</option>
+
+<option
+value="data_analyst">
+
+Data Analyst
+
+</option>
+
+<option
+value="ai_engineer">
+
+AI Engineer
+
+</option>
+
+<option
+value="hr_interview">
+
+HR Interview
+
+</option>
+
+</select>
+
+</div>
+
+<!-- Difficulty -->
+
+<div class="input-group">
+
+<label>
+
+Difficulty
+
+</label>
+
+<select
+id="difficulty"
+required>
+
+<option
+value=""
+selected
+disabled>
+
+Select Difficulty
+
+</option>
+
+<option
+value="easy">
+
+Easy
+
+</option>
+
+<option
+value="medium">
+
+Medium
+
+</option>
+
+<option
+value="hard">
+
+Hard
+
+</option>
+
+</select>
+
+</div>
+
+<!-- Questions -->
+
+<div class="input-group">
+
+<label>
+
+Number of Questions
+
+</label>
+
+<select
+id="questions">
+
+<option>
+
+5
+
+</option>
+
+<option
+selected>
+
+10
+
+</option>
+
+<option>
+
+15
+
+</option>
+
+<option>
+
+20
+
+</option>
+
+</select>
+
+</div>
+
+<!-- Estimated Time -->
+
+<div class="time-box">
+
+<i
+class="fa-regular fa-clock">
+
+</i>
+
+Estimated Time :
+
+<strong>
+
+15 - 20 Minutes
+
+</strong>
+
+</div>
+
+<button
+type="submit"
+class="start-btn">
+
+Start Interview
+
+<i
+class="fa-solid fa-arrow-right">
+
+</i>
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/toast.js"></script>
+<script src="js/setup.js"></script>
+
+</body>
+
+</html>

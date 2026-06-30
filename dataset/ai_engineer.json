@@ -1,0 +1,704 @@
+[
+  {
+    "id": 1,
+    "topic": "Artificial Intelligence",
+    "difficulty": "easy",
+    "question": "What is Artificial Intelligence?",
+    "expected_answer": "Artificial Intelligence is the simulation of human intelligence by machines to perform tasks such as learning, reasoning, problem-solving, perception, and decision-making.",
+    "keywords": [
+      "AI",
+      "intelligence",
+      "learning",
+      "reasoning",
+      "automation"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is Machine Learning?",
+    "expected_answer": "Machine Learning is a subset of AI that enables computers to learn patterns from data and make predictions without being explicitly programmed.",
+    "keywords": [
+      "Machine Learning",
+      "ML",
+      "training",
+      "prediction",
+      "data"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Deep Learning",
+    "difficulty": "easy",
+    "question": "What is Deep Learning?",
+    "expected_answer": "Deep Learning is a subset of Machine Learning that uses neural networks with multiple hidden layers to learn complex patterns from large datasets.",
+    "keywords": [
+      "Deep Learning",
+      "Neural Network",
+      "layers",
+      "AI",
+      "ML"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Supervised Learning",
+    "difficulty": "easy",
+    "question": "What is supervised learning?",
+    "expected_answer": "Supervised learning trains a model using labeled data to predict outputs for new inputs.",
+    "keywords": [
+      "supervised",
+      "labels",
+      "training",
+      "classification",
+      "regression"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Unsupervised Learning",
+    "difficulty": "easy",
+    "question": "What is unsupervised learning?",
+    "expected_answer": "Unsupervised learning discovers patterns or structures in unlabeled data.",
+    "keywords": [
+      "unsupervised",
+      "clustering",
+      "patterns",
+      "unlabeled",
+      "ML"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Reinforcement Learning",
+    "difficulty": "medium",
+    "question": "What is reinforcement learning?",
+    "expected_answer": "Reinforcement learning trains an agent to make decisions by interacting with an environment and receiving rewards or penalties.",
+    "keywords": [
+      "reinforcement",
+      "agent",
+      "reward",
+      "environment",
+      "policy"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Neural Networks",
+    "difficulty": "easy",
+    "question": "What is an Artificial Neural Network (ANN)?",
+    "expected_answer": "An ANN is a computational model inspired by the human brain that consists of interconnected neurons organized into layers.",
+    "keywords": [
+      "ANN",
+      "neurons",
+      "input layer",
+      "hidden layer",
+      "output layer"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Activation Functions",
+    "difficulty": "medium",
+    "question": "What is an activation function?",
+    "expected_answer": "An activation function introduces non-linearity into a neural network, enabling it to learn complex relationships.",
+    "keywords": [
+      "activation",
+      "ReLU",
+      "Sigmoid",
+      "Tanh",
+      "non-linearity"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Loss Functions",
+    "difficulty": "medium",
+    "question": "What is a loss function?",
+    "expected_answer": "A loss function measures the difference between predicted and actual values and guides model optimization during training.",
+    "keywords": [
+      "loss",
+      "error",
+      "optimization",
+      "training",
+      "cost"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Optimization",
+    "difficulty": "medium",
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm that minimizes the loss function by updating model parameters in the direction of the negative gradient.",
+    "keywords": [
+      "gradient descent",
+      "optimizer",
+      "loss",
+      "weights",
+      "learning rate"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "CNN",
+    "difficulty": "medium",
+    "question": "What is a Convolutional Neural Network (CNN)?",
+    "expected_answer": "CNN is a deep learning architecture designed for image processing using convolutional layers, pooling layers, and fully connected layers.",
+    "keywords": [
+      "CNN",
+      "convolution",
+      "pooling",
+      "image",
+      "computer vision"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "RNN",
+    "difficulty": "medium",
+    "question": "What is a Recurrent Neural Network (RNN)?",
+    "expected_answer": "RNN is a neural network architecture designed for sequential data by maintaining information from previous time steps.",
+    "keywords": [
+      "RNN",
+      "sequence",
+      "time series",
+      "memory",
+      "NLP"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "LSTM",
+    "difficulty": "medium",
+    "question": "Why was LSTM introduced?",
+    "expected_answer": "LSTM addresses the vanishing gradient problem in RNNs by using memory cells and gates to retain long-term dependencies.",
+    "keywords": [
+      "LSTM",
+      "memory",
+      "vanishing gradient",
+      "sequence",
+      "RNN"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Transformers",
+    "difficulty": "medium",
+    "question": "What is the Transformer architecture?",
+    "expected_answer": "The Transformer is a deep learning architecture based on self-attention mechanisms that processes input sequences in parallel.",
+    "keywords": [
+      "Transformer",
+      "attention",
+      "self-attention",
+      "encoder",
+      "decoder"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "LLMs",
+    "difficulty": "medium",
+    "question": "What is a Large Language Model (LLM)?",
+    "expected_answer": "An LLM is a transformer-based model trained on massive text datasets to understand and generate human-like language.",
+    "keywords": [
+      "LLM",
+      "Transformer",
+      "GPT",
+      "language model",
+      "NLP"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Prompt Engineering",
+    "difficulty": "easy",
+    "question": "What is Prompt Engineering?",
+    "expected_answer": "Prompt Engineering is the process of designing effective prompts to improve the quality and accuracy of responses generated by language models.",
+    "keywords": [
+      "prompt",
+      "LLM",
+      "AI",
+      "instruction",
+      "GPT"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Embeddings",
+    "difficulty": "medium",
+    "question": "What are embeddings?",
+    "expected_answer": "Embeddings are dense numerical vector representations of text, images, or other data that capture semantic meaning.",
+    "keywords": [
+      "embeddings",
+      "vectors",
+      "semantic",
+      "representation",
+      "AI"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "RAG",
+    "difficulty": "hard",
+    "question": "What is Retrieval-Augmented Generation (RAG)?",
+    "expected_answer": "RAG combines information retrieval with language generation by retrieving relevant documents before generating an answer.",
+    "keywords": [
+      "RAG",
+      "retrieval",
+      "generation",
+      "LLM",
+      "documents"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Vector Database",
+    "difficulty": "hard",
+    "question": "What is a vector database?",
+    "expected_answer": "A vector database stores and indexes embeddings for efficient similarity search in AI applications.",
+    "keywords": [
+      "vector database",
+      "embeddings",
+      "similarity search",
+      "FAISS",
+      "Pinecone"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "PyTorch",
+    "difficulty": "medium",
+    "question": "Why is PyTorch popular in AI development?",
+    "expected_answer": "PyTorch provides dynamic computation graphs, GPU acceleration, and an intuitive API for deep learning research and production.",
+    "keywords": [
+      "PyTorch",
+      "GPU",
+      "deep learning",
+      "tensor",
+      "autograd"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "TensorFlow",
+    "difficulty": "medium",
+    "question": "What is TensorFlow?",
+    "expected_answer": "TensorFlow is an open-source machine learning framework used to build, train, and deploy deep learning models.",
+    "keywords": [
+      "TensorFlow",
+      "deep learning",
+      "framework",
+      "training",
+      "deployment"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Hugging Face",
+    "difficulty": "medium",
+    "question": "What is Hugging Face?",
+    "expected_answer": "Hugging Face is an AI platform that provides pretrained transformer models, datasets, tokenizers, and tools for NLP and generative AI.",
+    "keywords": [
+      "Hugging Face",
+      "Transformers",
+      "datasets",
+      "tokenizer",
+      "NLP"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Computer Vision",
+    "difficulty": "medium",
+    "question": "What is Computer Vision?",
+    "expected_answer": "Computer Vision enables machines to interpret and analyze images and videos for tasks such as classification, detection, and segmentation.",
+    "keywords": [
+      "computer vision",
+      "images",
+      "detection",
+      "classification",
+      "segmentation"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Natural Language Processing",
+    "difficulty": "medium",
+    "question": "What is Natural Language Processing (NLP)?",
+    "expected_answer": "NLP enables computers to understand, process, and generate human language using computational techniques.",
+    "keywords": [
+      "NLP",
+      "language",
+      "text",
+      "tokenization",
+      "transformers"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Projects",
+    "difficulty": "hard",
+    "question": "Explain an AI or Machine Learning project you have worked on.",
+    "expected_answer": "Describe the problem statement, dataset, preprocessing, model selection, training, evaluation, deployment, challenges faced, and business impact using the STAR method.",
+    "keywords": [
+      "project",
+      "dataset",
+      "model",
+      "deployment",
+      "evaluation"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Feature Engineering",
+    "difficulty": "medium",
+    "question": "What is feature engineering in Machine Learning?",
+    "expected_answer": "Feature engineering is the process of selecting, transforming, and creating meaningful input features from raw data to improve machine learning model performance.",
+    "keywords": [
+      "feature engineering",
+      "feature selection",
+      "feature extraction",
+      "preprocessing",
+      "machine learning"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Overfitting",
+    "difficulty": "medium",
+    "question": "What is overfitting in Machine Learning?",
+    "expected_answer": "Overfitting occurs when a model learns the training data too well, including noise, resulting in poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training",
+      "generalization",
+      "high variance",
+      "machine learning"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Underfitting",
+    "difficulty": "medium",
+    "question": "What is underfitting?",
+    "expected_answer": "Underfitting occurs when a model is too simple to capture patterns in the training data, leading to poor performance on both training and test data.",
+    "keywords": [
+      "underfitting",
+      "bias",
+      "model",
+      "training",
+      "generalization"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Regularization",
+    "difficulty": "hard",
+    "question": "What is regularization? Explain L1 and L2 regularization.",
+    "expected_answer": "Regularization reduces overfitting by penalizing large model weights. L1 adds the absolute values of weights and can produce sparse models, while L2 adds squared weights to reduce large coefficients.",
+    "keywords": [
+      "regularization",
+      "L1",
+      "L2",
+      "Ridge",
+      "Lasso"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Cross Validation",
+    "difficulty": "medium",
+    "question": "What is K-Fold Cross Validation?",
+    "expected_answer": "K-Fold Cross Validation splits the dataset into K subsets, trains the model K times using different validation sets, and averages the results for reliable evaluation.",
+    "keywords": [
+      "cross validation",
+      "K-Fold",
+      "validation",
+      "evaluation",
+      "model"
+    ]
+  },
+  {
+    "id": 31,
+    "topic": "Evaluation Metrics",
+    "difficulty": "medium",
+    "question": "What is the difference between Precision and Recall?",
+    "expected_answer": "Precision measures the proportion of correctly predicted positive instances among predicted positives, while Recall measures the proportion of correctly predicted positives among actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics",
+      "confusion matrix"
+    ]
+  },
+  {
+    "id": 32,
+    "topic": "Evaluation Metrics",
+    "difficulty": "medium",
+    "question": "What is the F1-Score?",
+    "expected_answer": "The F1-Score is the harmonic mean of Precision and Recall and is useful when balancing false positives and false negatives.",
+    "keywords": [
+      "F1-score",
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ]
+  },
+  {
+    "id": 33,
+    "topic": "Evaluation Metrics",
+    "difficulty": "hard",
+    "question": "What is the ROC Curve and AUC?",
+    "expected_answer": "The ROC Curve plots True Positive Rate against False Positive Rate at different thresholds. AUC measures the model's ability to distinguish between classes.",
+    "keywords": [
+      "ROC",
+      "AUC",
+      "classification",
+      "evaluation",
+      "metrics"
+    ]
+  },
+  {
+    "id": 34,
+    "topic": "Hyperparameter Tuning",
+    "difficulty": "hard",
+    "question": "What is hyperparameter tuning?",
+    "expected_answer": "Hyperparameter tuning is the process of finding the optimal values for model parameters using techniques such as Grid Search, Random Search, or Bayesian Optimization.",
+    "keywords": [
+      "hyperparameter",
+      "Grid Search",
+      "Random Search",
+      "optimization",
+      "machine learning"
+    ]
+  },
+  {
+    "id": 35,
+    "topic": "Decision Trees",
+    "difficulty": "medium",
+    "question": "What is a Decision Tree?",
+    "expected_answer": "A Decision Tree is a supervised learning algorithm that splits data into branches based on feature values to make predictions.",
+    "keywords": [
+      "decision tree",
+      "classification",
+      "regression",
+      "tree",
+      "ML"
+    ]
+  },
+  {
+    "id": 36,
+    "topic": "Random Forest",
+    "difficulty": "medium",
+    "question": "What is Random Forest?",
+    "expected_answer": "Random Forest is an ensemble learning algorithm that combines multiple decision trees to improve prediction accuracy and reduce overfitting.",
+    "keywords": [
+      "Random Forest",
+      "ensemble",
+      "decision tree",
+      "bagging",
+      "classification"
+    ]
+  },
+  {
+    "id": 37,
+    "topic": "Support Vector Machine",
+    "difficulty": "hard",
+    "question": "What is a Support Vector Machine (SVM)?",
+    "expected_answer": "SVM is a supervised learning algorithm that identifies the optimal hyperplane to separate different classes with the maximum margin.",
+    "keywords": [
+      "SVM",
+      "hyperplane",
+      "classification",
+      "margin",
+      "support vectors"
+    ]
+  },
+  {
+    "id": 38,
+    "topic": "K-Nearest Neighbors",
+    "difficulty": "medium",
+    "question": "What is the K-Nearest Neighbors (KNN) algorithm?",
+    "expected_answer": "KNN is a supervised learning algorithm that classifies or predicts values based on the nearest neighboring data points.",
+    "keywords": [
+      "KNN",
+      "neighbors",
+      "classification",
+      "distance",
+      "supervised learning"
+    ]
+  },
+  
+  {
+    "id": 39,
+    "topic": "Naive Bayes",
+    "difficulty": "medium",
+    "question": "What is the Naive Bayes algorithm?",
+    "expected_answer": "Naive Bayes is a probabilistic supervised learning algorithm based on Bayes' Theorem. It assumes that all features are conditionally independent given the target class.",
+    "keywords": [
+      "Naive Bayes",
+      "Bayes theorem",
+      "probability",
+      "classification",
+      "independence"
+    ]
+  },
+  {
+    "id": 40,
+    "topic": "XGBoost",
+    "difficulty": "hard",
+    "question": "What is XGBoost and why is it popular?",
+    "expected_answer": "XGBoost is an optimized gradient boosting algorithm known for high performance, regularization, parallel processing, and handling missing values efficiently.",
+    "keywords": [
+      "XGBoost",
+      "gradient boosting",
+      "ensemble",
+      "regularization",
+      "performance"
+    ]
+  },
+  {
+    "id": 41,
+    "topic": "Dimensionality Reduction",
+    "difficulty": "hard",
+    "question": "What is Principal Component Analysis (PCA)?",
+    "expected_answer": "PCA is a dimensionality reduction technique that transforms correlated features into a smaller number of uncorrelated principal components while preserving maximum variance.",
+    "keywords": [
+      "PCA",
+      "dimensionality reduction",
+      "principal components",
+      "variance",
+      "feature reduction"
+    ]
+  },
+  {
+    "id": 42,
+    "topic": "Visualization",
+    "difficulty": "hard",
+    "question": "What is t-SNE and when would you use it?",
+    "expected_answer": "t-SNE is a dimensionality reduction algorithm used primarily for visualizing high-dimensional data in two or three dimensions while preserving local relationships.",
+    "keywords": [
+      "t-SNE",
+      "visualization",
+      "dimensionality reduction",
+      "high dimensional data",
+      "machine learning"
+    ]
+  },
+  {
+    "id": 43,
+    "topic": "Explainable AI",
+    "difficulty": "hard",
+    "question": "What is Explainable AI (XAI)?",
+    "expected_answer": "Explainable AI focuses on making AI model predictions understandable and transparent so that humans can interpret how decisions are made.",
+    "keywords": [
+      "Explainable AI",
+      "XAI",
+      "interpretability",
+      "transparency",
+      "trust"
+    ]
+  },
+  {
+    "id": 44,
+    "topic": "Explainable AI",
+    "difficulty": "hard",
+    "question": "What are SHAP and LIME?",
+    "expected_answer": "SHAP and LIME are model explanation techniques. SHAP uses Shapley values to measure feature importance, while LIME explains individual predictions using locally interpretable models.",
+    "keywords": [
+      "SHAP",
+      "LIME",
+      "feature importance",
+      "model explanation",
+      "XAI"
+    ]
+  },
+  {
+    "id": 45,
+    "topic": "MLOps",
+    "difficulty": "hard",
+    "question": "What is MLOps?",
+    "expected_answer": "MLOps combines machine learning, DevOps, and data engineering practices to automate model development, deployment, monitoring, and maintenance.",
+    "keywords": [
+      "MLOps",
+      "deployment",
+      "monitoring",
+      "CI/CD",
+      "automation"
+    ]
+  },
+  {
+    "id": 46,
+    "topic": "Model Deployment",
+    "difficulty": "hard",
+    "question": "How would you deploy a machine learning model into production?",
+    "expected_answer": "Train and save the model, create an API using FastAPI or Flask, containerize it with Docker, deploy it to a cloud platform, monitor performance, and retrain as needed.",
+    "keywords": [
+      "deployment",
+      "FastAPI",
+      "Flask",
+      "Docker",
+      "cloud"
+    ]
+  },
+  {
+    "id": 47,
+    "topic": "AI Ethics",
+    "difficulty": "medium",
+    "question": "Why are ethics important in Artificial Intelligence?",
+    "expected_answer": "AI ethics ensure fairness, transparency, accountability, privacy, and responsible use of AI systems while minimizing bias and harmful outcomes.",
+    "keywords": [
+      "AI ethics",
+      "fairness",
+      "bias",
+      "privacy",
+      "accountability"
+    ]
+  },
+  {
+    "id": 48,
+    "topic": "Large Language Models",
+    "difficulty": "hard",
+    "question": "What are hallucinations in Large Language Models and how can they be reduced?",
+    "expected_answer": "Hallucinations occur when an LLM generates incorrect or fabricated information. They can be reduced using better prompts, Retrieval-Augmented Generation (RAG), fine-tuning, high-quality data, and verification mechanisms.",
+    "keywords": [
+      "hallucination",
+      "LLM",
+      "RAG",
+      "prompt engineering",
+      "fine tuning"
+    ]
+  },
+  {
+    "id": 49,
+    "topic": "Generative AI",
+    "difficulty": "hard",
+    "question": "What is the difference between prompt engineering and fine-tuning?",
+    "expected_answer": "Prompt engineering improves model outputs by designing effective prompts without changing model weights, whereas fine-tuning updates model parameters using additional task-specific training data.",
+    "keywords": [
+      "prompt engineering",
+      "fine tuning",
+      "LLM",
+      "transformers",
+      "training"
+    ]
+  },
+  {
+    "id": 50,
+    "topic": "Projects",
+    "difficulty": "hard",
+    "question": "Describe an AI project you developed, including the architecture, tools, challenges, evaluation metrics, deployment strategy, and business impact.",
+    "expected_answer": "Explain the problem statement, dataset, preprocessing, feature engineering, model selection, evaluation metrics, deployment using APIs or cloud services, challenges encountered, and measurable business outcomes using the STAR method.",
+    "keywords": [
+      "AI project",
+      "deployment",
+      "evaluation",
+      "architecture",
+      "STAR"
+    ]
+  }
+
+]

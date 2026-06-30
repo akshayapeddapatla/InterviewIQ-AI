@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "topic": "Self Introduction",
+    "difficulty": "easy",
+    "question": "Tell me about yourself.",
+    "expected_answer": "Introduce yourself by mentioning your education, skills, projects, internships, achievements, and career goals in a concise and structured manner.",
+    "keywords": ["education", "skills", "projects", "career goals", "introduction"]
+  },
+  {
+    "id": 2,
+    "topic": "Company",
+    "difficulty": "easy",
+    "question": "Why do you want to work for our company?",
+    "expected_answer": "Explain your interest in the company's culture, values, growth opportunities, and how your skills align with its goals.",
+    "keywords": ["company", "culture", "growth", "values", "career"]
+  },
+  {
+    "id": 3,
+    "topic": "Company Research",
+    "difficulty": "easy",
+    "question": "What do you know about our company?",
+    "expected_answer": "Describe the company's products, services, vision, achievements, market presence, and recent developments.",
+    "keywords": ["company", "products", "services", "research", "industry"]
+  },
+  {
+    "id": 4,
+    "topic": "Strengths",
+    "difficulty": "easy",
+    "question": "What are your strengths?",
+    "expected_answer": "Mention strengths relevant to the role with examples demonstrating those qualities.",
+    "keywords": ["strengths", "teamwork", "communication", "problem solving", "confidence"]
+  },
+  {
+    "id": 5,
+    "topic": "Weaknesses",
+    "difficulty": "medium",
+    "question": "What are your weaknesses?",
+    "expected_answer": "Mention a genuine weakness and explain the steps you are taking to improve it.",
+    "keywords": ["weakness", "improvement", "learning", "growth", "self awareness"]
+  },
+  {
+    "id": 6,
+    "topic": "Career Goals",
+    "difficulty": "easy",
+    "question": "Where do you see yourself in five years?",
+    "expected_answer": "Discuss your professional growth, technical expertise, leadership aspirations, and long-term contribution.",
+    "keywords": ["career", "future", "growth", "leadership", "learning"]
+  },
+  {
+    "id": 7,
+    "topic": "Hiring",
+    "difficulty": "easy",
+    "question": "Why should we hire you?",
+    "expected_answer": "Highlight your technical skills, communication, willingness to learn, and ability to contribute to the organization.",
+    "keywords": ["skills", "learning", "teamwork", "confidence", "contribution"]
+  },
+  {
+    "id": 8,
+    "topic": "Motivation",
+    "difficulty": "easy",
+    "question": "What motivates you?",
+    "expected_answer": "Explain what drives you professionally, such as learning, solving problems, teamwork, or achieving goals.",
+    "keywords": ["motivation", "goals", "learning", "growth", "achievement"]
+  },
+  {
+    "id": 9,
+    "topic": "Achievement",
+    "difficulty": "easy",
+    "question": "What is your greatest achievement?",
+    "expected_answer": "Describe a meaningful achievement and explain its impact and what you learned from it.",
+    "keywords": ["achievement", "success", "projects", "impact", "learning"]
+  },
+  {
+    "id": 10,
+    "topic": "Failure",
+    "difficulty": "medium",
+    "question": "Tell me about a failure and what you learned from it.",
+    "expected_answer": "Describe a real failure, explain what went wrong, what you learned, and how you improved.",
+    "keywords": ["failure", "learning", "growth", "reflection", "improvement"]
+  },
+  {
+    "id": 11,
+    "topic": "Teamwork",
+    "difficulty": "easy",
+    "question": "Describe a time when you worked in a team.",
+    "expected_answer": "Explain your role, responsibilities, collaboration, and the successful outcome.",
+    "keywords": ["teamwork", "communication", "collaboration", "project", "success"]
+  },
+  {
+    "id": 12,
+    "topic": "Leadership",
+    "difficulty": "medium",
+    "question": "Have you ever led a team?",
+    "expected_answer": "Discuss your leadership experience, challenges faced, decisions made, and project outcome.",
+    "keywords": ["leadership", "team", "responsibility", "decision making", "success"]
+  },
+  {
+    "id": 13,
+    "topic": "Conflict",
+    "difficulty": "medium",
+    "question": "How do you handle conflicts in a team?",
+    "expected_answer": "Explain how you listen to all perspectives, communicate effectively, and resolve conflicts professionally.",
+    "keywords": ["conflict", "communication", "teamwork", "resolution", "respect"]
+  },
+  {
+    "id": 14,
+    "topic": "Pressure",
+    "difficulty": "medium",
+    "question": "Can you work under pressure?",
+    "expected_answer": "Explain how you prioritize tasks, stay organized, and maintain quality while meeting deadlines.",
+    "keywords": ["pressure", "deadlines", "prioritization", "organization", "time management"]
+  },
+  {
+    "id": 15,
+    "topic": "Adaptability",
+    "difficulty": "easy",
+    "question": "How do you adapt to change?",
+    "expected_answer": "Describe your flexibility, willingness to learn, and ability to embrace new challenges.",
+    "keywords": ["adaptability", "learning", "flexibility", "change", "growth"]
+  },
+  {
+    "id": 16,
+    "topic": "Communication",
+    "difficulty": "easy",
+    "question": "How would your friends describe you?",
+    "expected_answer": "Highlight positive qualities like reliability, communication, honesty, and teamwork.",
+    "keywords": ["communication", "personality", "reliable", "teamwork", "positive"]
+  },
+  {
+    "id": 17,
+    "topic": "Decision Making",
+    "difficulty": "medium",
+    "question": "Describe a time when you made an important decision.",
+    "expected_answer": "Use the STAR method to explain the situation, decision, action, and outcome.",
+    "keywords": ["decision", "analysis", "responsibility", "STAR", "result"]
+  },
+  {
+    "id": 18,
+    "topic": "Learning",
+    "difficulty": "easy",
+    "question": "How do you keep yourself updated with new technologies?",
+    "expected_answer": "Mention online courses, documentation, coding practice, technical blogs, and personal projects.",
+    "keywords": ["learning", "technology", "courses", "projects", "practice"]
+  },
+  {
+    "id": 19,
+    "topic": "Time Management",
+    "difficulty": "medium",
+    "question": "How do you prioritize your work?",
+    "expected_answer": "Explain how you categorize tasks based on urgency, importance, deadlines, and impact.",
+    "keywords": ["planning", "prioritization", "organization", "deadlines", "time management"]
+  },
+  {
+    "id": 20,
+    "topic": "Work Ethics",
+    "difficulty": "easy",
+    "question": "What does professionalism mean to you?",
+    "expected_answer": "Discuss integrity, responsibility, respect, accountability, and commitment to quality work.",
+    "keywords": ["professionalism", "integrity", "responsibility", "ethics", "respect"]
+  },
+  {
+    "id": 21,
+    "topic": "Relocation",
+    "difficulty": "easy",
+    "question": "Are you willing to relocate?",
+    "expected_answer": "Express your willingness to relocate if it supports your career growth and company requirements.",
+    "keywords": ["relocation", "flexibility", "career", "location", "opportunity"]
+  },
+  {
+    "id": 22,
+    "topic": "Shift",
+    "difficulty": "easy",
+    "question": "Are you comfortable working in rotational shifts?",
+    "expected_answer": "Express flexibility and willingness to work according to business needs.",
+    "keywords": ["shift", "flexibility", "schedule", "availability", "adaptability"]
+  },
+  {
+    "id": 23,
+    "topic": "Learning",
+    "difficulty": "easy",
+    "question": "Are you willing to learn new technologies?",
+    "expected_answer": "Show enthusiasm for continuous learning and adapting to emerging technologies.",
+    "keywords": ["learning", "technology", "adaptability", "growth", "curiosity"]
+  },
+  {
+    "id": 24,
+    "topic": "Work Environment",
+    "difficulty": "easy",
+    "question": "Do you prefer working independently or in a team?",
+    "expected_answer": "State that you are comfortable with both while emphasizing the importance of collaboration.",
+    "keywords": ["teamwork", "independent", "collaboration", "communication", "flexibility"]
+  },
+  {
+    "id": 25,
+    "topic": "Closing",
+    "difficulty": "easy",
+    "question": "Do you have any questions for us?",
+    "expected_answer": "Ask thoughtful questions about the role, learning opportunities, team structure, or career growth.",
+    "keywords": ["role", "team", "growth", "learning", "culture"]
+  },
+  {
+    "id": 26,
+    "topic": "Behavioral",
+    "difficulty": "medium",
+    "question": "Describe a situation where you had to learn something quickly.",
+    "expected_answer": "Explain the situation, how you learned the required skill efficiently, and how you successfully applied it.",
+    "keywords": ["learning", "adaptability", "quick learner", "initiative", "STAR"]
+  },
+  {
+    "id": 27,
+    "topic": "Problem Solving",
+    "difficulty": "medium",
+    "question": "Describe a difficult problem you solved.",
+    "expected_answer": "Discuss the problem, your analysis, the solution you implemented, and the outcome using the STAR method.",
+    "keywords": ["problem solving", "analysis", "solution", "critical thinking", "STAR"]
+  },
+  {
+    "id": 28,
+    "topic": "Communication",
+    "difficulty": "medium",
+    "question": "Tell me about a time when you had to explain a complex idea to someone.",
+    "expected_answer": "Explain how you simplified the information, ensured understanding, and achieved effective communication.",
+    "keywords": ["communication", "clarity", "explanation", "presentation", "STAR"]
+  },
+  {
+    "id": 29,
+    "topic": "Goals",
+    "difficulty": "easy",
+    "question": "What are your short-term career goals?",
+    "expected_answer": "Discuss your plans to build technical skills, gain experience, and contribute effectively to the organization.",
+    "keywords": ["career", "goals", "learning", "growth", "development"]
+  },
+  {
+    "id": 30,
+    "topic": "Work Ethics",
+    "difficulty": "medium",
+    "question": "Describe a situation where you met a tight deadline.",
+    "expected_answer": "Explain how you planned your work, prioritized tasks, and successfully delivered on time.",
+    "keywords": ["deadline", "planning", "time management", "organization", "STAR"]
+  },
+  {
+    "id": 31,
+    "topic": "Ethics",
+    "difficulty": "hard",
+    "question": "Tell me about a time when you had to make an ethical decision.",
+    "expected_answer": "Describe the ethical dilemma, your decision-making process, and how you maintained integrity.",
+    "keywords": ["ethics", "integrity", "decision making", "professionalism", "responsibility"]
+  },
+  {
+    "id": 32,
+    "topic": "Leadership",
+    "difficulty": "medium",
+    "question": "How do you motivate your teammates?",
+    "expected_answer": "Explain how you encourage collaboration, recognize contributions, and support team members.",
+    "keywords": ["leadership", "motivation", "teamwork", "encouragement", "communication"]
+  },
+  {
+    "id": 33,
+    "topic": "Behavioral",
+    "difficulty": "medium",
+    "question": "Describe a time when you received constructive criticism.",
+    "expected_answer": "Explain how you accepted feedback positively and used it to improve your performance.",
+    "keywords": ["feedback", "improvement", "learning", "growth", "STAR"]
+  },
+  {
+    "id": 34,
+    "topic": "Adaptability",
+    "difficulty": "medium",
+    "question": "Tell me about a time when your plans changed unexpectedly.",
+    "expected_answer": "Describe how you adjusted your approach and successfully handled the situation.",
+    "keywords": ["adaptability", "change", "flexibility", "planning", "STAR"]
+  },
+  {
+    "id": 35,
+    "topic": "Customer Focus",
+    "difficulty": "medium",
+    "question": "How would you handle an unhappy customer or client?",
+    "expected_answer": "Explain how you would listen carefully, empathize, identify the issue, and provide a suitable solution.",
+    "keywords": ["customer service", "communication", "problem solving", "empathy", "resolution"]
+  },
+  {
+    "id": 36,
+    "topic": "Decision Making",
+    "difficulty": "hard",
+    "question": "Describe a situation where you had to make a decision with limited information.",
+    "expected_answer": "Explain how you analyzed available information, assessed risks, and made the best possible decision.",
+    "keywords": ["decision making", "analysis", "risk", "judgment", "critical thinking"]
+  },
+  {
+    "id": 37,
+    "topic": "Leadership",
+    "difficulty": "hard",
+    "question": "Describe a time when your team disagreed with your decision.",
+    "expected_answer": "Explain how you listened to concerns, justified your decision, and maintained team collaboration.",
+    "keywords": ["leadership", "conflict", "communication", "decision making", "teamwork"]
+  },
+  {
+    "id": 38,
+    "topic": "Innovation",
+    "difficulty": "medium",
+    "question": "Have you ever suggested an improvement to a process?",
+    "expected_answer": "Describe the improvement you suggested, why it was needed, and its positive impact.",
+    "keywords": ["innovation", "initiative", "improvement", "problem solving", "creativity"]
+  },
+  {
+    "id": 39,
+    "topic": "Responsibility",
+    "difficulty": "medium",
+    "question": "Tell me about a time when you took ownership of a task.",
+    "expected_answer": "Explain how you accepted responsibility, managed the task independently, and achieved the desired outcome.",
+    "keywords": ["ownership", "responsibility", "initiative", "accountability", "STAR"]
+  },
+  {
+    "id": 40,
+    "topic": "Behavioral",
+    "difficulty": "hard",
+    "question": "Describe your biggest professional challenge.",
+    "expected_answer": "Discuss the challenge, your approach, the actions you took, and the lessons learned.",
+    "keywords": ["challenge", "resilience", "problem solving", "growth", "STAR"]
+  },
+  {
+    "id": 41,
+    "topic": "Career",
+    "difficulty": "easy",
+    "question": "Why did you choose your field of study?",
+    "expected_answer": "Explain your interest in the subject, your passion, and how it aligns with your career goals.",
+    "keywords": ["education", "interest", "career", "passion", "learning"]
+  },
+  {
+    "id": 42,
+    "topic": "Behavioral",
+    "difficulty": "hard",
+    "question": "Tell me about a time when you failed to meet expectations.",
+    "expected_answer": "Describe the situation honestly, explain what you learned, and how you prevented similar issues later.",
+    "keywords": ["failure", "learning", "responsibility", "improvement", "reflection"]
+  },
+  {
+    "id": 43,
+    "topic": "Conflict",
+    "difficulty": "medium",
+    "question": "Describe a disagreement you had with a teammate.",
+    "expected_answer": "Explain how you communicated respectfully, understood different viewpoints, and resolved the disagreement.",
+    "keywords": ["conflict", "communication", "teamwork", "resolution", "collaboration"]
+  },
+  {
+    "id": 44,
+    "topic": "Leadership",
+    "difficulty": "hard",
+    "question": "How would you handle an underperforming team member?",
+    "expected_answer": "Explain how you would identify the issue, provide support, offer constructive feedback, and monitor improvement.",
+    "keywords": ["leadership", "mentoring", "feedback", "performance", "teamwork"]
+  },
+  {
+    "id": 45,
+    "topic": "Communication",
+    "difficulty": "medium",
+    "question": "Describe a presentation you delivered successfully.",
+    "expected_answer": "Explain how you prepared, communicated clearly, answered questions, and achieved the presentation objective.",
+    "keywords": ["presentation", "communication", "confidence", "preparation", "public speaking"]
+  },
+  {
+    "id": 46,
+    "topic": "Stress Management",
+    "difficulty": "medium",
+    "question": "How do you manage stress during busy periods?",
+    "expected_answer": "Discuss prioritization, planning, maintaining focus, and staying calm under pressure.",
+    "keywords": ["stress", "planning", "prioritization", "calm", "time management"]
+  },
+  {
+    "id": 47,
+    "topic": "Problem Solving",
+    "difficulty": "hard",
+    "question": "Describe a situation where you had very little information but still had to make a decision.",
+    "expected_answer": "Explain how you gathered available information, evaluated risks, made a logical decision, and adapted when needed.",
+    "keywords": ["problem solving", "analysis", "risk", "decision making", "adaptability"]
+  },
+  {
+    "id": 48,
+    "topic": "Behavioral",
+    "difficulty": "hard",
+    "question": "Tell me about a time when you had multiple priorities to manage.",
+    "expected_answer": "Explain how you organized your tasks, balanced priorities, communicated effectively, and met your objectives.",
+    "keywords": ["prioritization", "organization", "time management", "planning", "STAR"]
+  },
+  {
+    "id": 49,
+    "topic": "Company",
+    "difficulty": "easy",
+    "question": "What are your expectations from this job?",
+    "expected_answer": "Discuss opportunities for learning, career growth, meaningful work, collaboration, and professional development.",
+    "keywords": ["career", "growth", "learning", "expectations", "development"]
+  },
+  {
+    "id": 50,
+    "topic": "Closing",
+    "difficulty": "easy",
+    "question": "Is there anything else you would like us to know about you?",
+    "expected_answer": "Summarize your strengths, enthusiasm for the role, willingness to learn, and confidence in contributing to the organization.",
+    "keywords": ["strengths", "enthusiasm", "learning", "confidence", "contribution"]
+  }
+]

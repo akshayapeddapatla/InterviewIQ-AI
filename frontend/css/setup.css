@@ -1,0 +1,464 @@
+/* ==========================================
+   SETUP PAGE
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+    --primary:#7C3AED;
+    --secondary:#3B82F6;
+
+    --background:#070B1D;
+    --card:#111827;
+    --card2:#1F2937;
+
+    --white:#FFFFFF;
+    --text:#CBD5E1;
+
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:linear-gradient(
+        135deg,
+        #050816,
+        #070B1D,
+        #111827
+    );
+
+    color:white;
+
+    min-height:100vh;
+
+}
+
+/* ==========================================
+   PAGE
+========================================== */
+
+.setup-page{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.setup-card{
+
+    width:100%;
+
+    max-width:550px;
+
+    background:rgba(17,24,39,.95);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:45px;
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.45);
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.logo img{
+
+    width:50px;
+
+}
+
+.logo h1{
+
+    font-size:34px;
+
+}
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.setup-card h2{
+
+    text-align:center;
+
+    font-size:34px;
+
+    margin-bottom:12px;
+
+}
+
+.setup-card p{
+
+    text-align:center;
+
+    color:#CBD5E1;
+
+    margin-bottom:35px;
+
+    line-height:1.7;
+
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+#setupForm{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+/* ==========================================
+   INPUT GROUP
+========================================== */
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-group label{
+
+    font-size:15px;
+
+    font-weight:500;
+
+    margin-bottom:10px;
+
+    color:#F8FAFC;
+
+}
+
+/* ==========================================
+   INPUT
+========================================== */
+
+.input-group input,
+.input-group select{
+
+    width:100%;
+
+    height:56px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:#1F2937;
+
+    color:#FFFFFF;
+
+    padding:0 18px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    border:1px solid transparent;
+
+}
+
+.input-group input::placeholder{
+
+    color:#94A3B8;
+
+}
+
+.input-group input:focus,
+.input-group select:focus{
+
+    border:1px solid #7C3AED;
+
+    box-shadow:0 0 0 4px rgba(124,58,237,.15);
+
+}
+
+/* ==========================================
+   SELECT
+========================================== */
+
+.input-group select{
+
+    cursor:pointer;
+
+    appearance:none;
+
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='white' viewBox='0 0 16 16'%3E%3Cpath d='M1.5 5.5l6.5 6 6.5-6'/%3E%3C/svg%3E");
+
+    background-repeat:no-repeat;
+
+    background-position:right 18px center;
+
+    padding-right:50px;
+
+}
+
+/* ==========================================
+   TIME BOX
+========================================== */
+
+.time-box{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    background:#1F2937;
+
+    border-radius:14px;
+
+    padding:16px;
+
+    color:#CBD5E1;
+
+    font-size:15px;
+
+}
+
+.time-box i{
+
+    color:#22C55E;
+
+    font-size:18px;
+
+}
+
+.time-box strong{
+
+    color:#FFFFFF;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.start-btn{
+
+    width:100%;
+
+    height:58px;
+
+    margin-top:10px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:14px;
+
+    background:linear-gradient(
+        135deg,
+        #7C3AED,
+        #3B82F6
+    );
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    transition:.35s;
+
+}
+
+.start-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 18px 35px rgba(124,58,237,.35);
+
+}
+
+.start-btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+.setup-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.setup-page{
+
+padding:20px;
+
+}
+
+.setup-card{
+
+padding:30px 22px;
+
+}
+
+.logo h1{
+
+font-size:26px;
+
+}
+
+.setup-card h2{
+
+font-size:28px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.setup-card{
+
+padding:22px 18px;
+
+}
+
+.logo{
+
+flex-direction:column;
+
+gap:10px;
+
+}
+
+.logo img{
+
+width:42px;
+
+}
+
+.logo h1{
+
+font-size:22px;
+
+}
+
+.setup-card h2{
+
+font-size:24px;
+
+}
+
+.input-group input,
+.input-group select{
+
+height:52px;
+
+}
+
+.start-btn{
+
+height:54px;
+
+font-size:16px;
+
+}
+
+}

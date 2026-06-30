@@ -1,0 +1,609 @@
+/* ==========================================
+   FINAL DASHBOARD
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root{
+
+    --primary:#7C3AED;
+    --secondary:#3B82F6;
+    --success:#22C55E;
+
+    --bg:#070B1D;
+    --card:#111827;
+    --card2:#1F2937;
+
+    --text:#FFFFFF;
+    --subtext:#CBD5E1;
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:linear-gradient(
+        135deg,
+        #050816,
+        #070B1D,
+        #111827
+    );
+
+    color:white;
+
+}
+
+.dashboard{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:45px;
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.dashboard-header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.dashboard-header h1{
+
+    font-size:40px;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+}
+
+.dashboard-header p{
+
+    color:#CBD5E1;
+
+    font-size:17px;
+
+}
+
+/* ==========================================
+   CANDIDATE CARD
+========================================== */
+
+.candidate-card{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    background:#111827;
+
+    padding:28px;
+
+    border-radius:18px;
+
+    margin-bottom:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.info-item{
+
+    text-align:center;
+
+}
+
+.info-item span{
+
+    display:block;
+
+    color:#94A3B8;
+
+    font-size:14px;
+
+    margin-bottom:10px;
+
+}
+
+.info-item h3{
+
+    font-size:22px;
+
+    color:white;
+
+}
+
+/* ==========================================
+   SCORE CARDS
+========================================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin-bottom:40px;
+
+}
+
+.card{
+
+    background:#111827;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h2{
+
+    font-size:34px;
+
+    color:#7C3AED;
+
+    margin-bottom:10px;
+
+}
+
+.card span{
+
+    color:#CBD5E1;
+
+    font-size:15px;
+
+}
+/* ==========================================
+   CHARTS
+========================================== */
+
+.charts{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+    margin-bottom:40px;
+
+}
+
+.chart-card{
+
+    background:#111827;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    text-align:center;
+
+}
+
+.chart-card h2{
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================================
+   PIE CHART
+========================================== */
+
+#pieChart{
+
+    width:260px !important;
+
+    height:260px !important;
+
+    display:block;
+
+    margin:auto;
+
+}
+
+/* ==========================================
+   BAR CHART
+========================================== */
+
+#barChart{
+
+    width:100% !important;
+
+    height:300px !important;
+
+}
+
+/* ==========================================
+   ANALYSIS
+========================================== */
+
+.analysis{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+    margin-bottom:40px;
+
+}
+
+.box{
+
+    background:#111827;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.box h2{
+
+    color:#7C3AED;
+
+    margin-bottom:20px;
+
+    font-size:24px;
+
+}
+
+.box ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.box li{
+
+    background:#1F2937;
+
+    padding:14px 18px;
+
+    border-radius:10px;
+
+    margin-bottom:12px;
+
+    color:#CBD5E1;
+
+    font-size:15px;
+
+    line-height:1.6;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:20px;
+
+}
+
+.primary-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(
+        135deg,
+        #7C3AED,
+        #3B82F6
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(124,58,237,.35);
+
+}
+/* ==========================================
+   DASHBOARD ANIMATION
+========================================== */
+
+.candidate-card,
+.card,
+.chart-card,
+.box{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111827;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#7C3AED;
+
+    border-radius:20px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+.dashboard{
+
+padding:35px;
+
+}
+
+.candidate-card{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+.charts{
+
+grid-template-columns:1fr;
+
+}
+
+.analysis{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/* ========================================== */
+
+@media(max-width:768px){
+
+.dashboard{
+
+padding:20px;
+
+}
+
+.dashboard-header h1{
+
+font-size:30px;
+
+}
+
+.dashboard-header p{
+
+font-size:15px;
+
+}
+
+.candidate-card{
+
+grid-template-columns:1fr;
+
+}
+
+.info-item h3{
+
+font-size:20px;
+
+}
+
+.card{
+
+padding:25px;
+
+}
+
+.card h2{
+
+font-size:30px;
+
+}
+
+.chart-card{
+
+padding:20px;
+
+}
+
+.chart-card h2{
+
+font-size:20px;
+
+}
+
+#pieChart{
+
+width:220px !important;
+
+height:220px !important;
+
+}
+
+#barChart{
+
+height:260px !important;
+
+}
+
+.box{
+
+padding:20px;
+
+}
+
+.box h2{
+
+font-size:22px;
+
+}
+
+.box li{
+
+font-size:14px;
+
+}
+
+.primary-btn{
+
+width:100%;
+
+}
+
+}
+
+/* ========================================== */
+
+@media(max-width:500px){
+
+.dashboard-header h1{
+
+font-size:26px;
+
+}
+
+.dashboard-header p{
+
+font-size:14px;
+
+}
+
+.card h2{
+
+font-size:28px;
+
+}
+
+.info-item h3{
+
+font-size:18px;
+
+}
+
+#pieChart{
+
+width:190px !important;
+
+height:190px !important;
+
+}
+
+#barChart{
+
+height:220px !important;
+
+}
+
+}

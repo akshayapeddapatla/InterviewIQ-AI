@@ -1,0 +1,725 @@
+/* ==========================================
+   INTERVIEW PAGE
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+    --primary:#7C3AED;
+    --secondary:#3B82F6;
+
+    --background:#070B1D;
+
+    --card:#111827;
+
+    --card2:#1F2937;
+
+    --white:#FFFFFF;
+
+    --text:#CBD5E1;
+
+    --success:#22C55E;
+
+}
+
+/* =============================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:linear-gradient(
+        135deg,
+        #050816,
+        #070B1D,
+        #111827
+    );
+
+    color:white;
+
+    min-height:100vh;
+
+}
+
+/* =============================== */
+
+.interview-container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.interview-card{
+
+    width:100%;
+
+    max-width:950px;
+
+    background:#111827;
+
+    border-radius:24px;
+
+    padding:40px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.45);
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.top-bar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+.top-bar h1{
+
+    font-size:34px;
+
+    margin-bottom:5px;
+
+}
+
+.top-bar p{
+
+    color:#CBD5E1;
+
+}
+
+/* ==========================================
+   TIMER
+========================================== */
+
+.timer-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#1F2937;
+
+    padding:14px 20px;
+
+    border-radius:12px;
+
+    color:#22C55E;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.timer-box i{
+
+    font-size:22px;
+
+}
+
+/* ==========================================
+   PROGRESS
+========================================== */
+
+.progress-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:18px;
+
+}
+
+.progress-header h2{
+
+    font-size:24px;
+
+}
+
+.topic{
+
+    background:linear-gradient(
+        135deg,
+        #7C3AED,
+        #3B82F6
+    );
+
+    padding:10px 20px;
+
+    border-radius:25px;
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+/* ==========================================
+   PROGRESS BAR
+========================================== */
+
+.progress-bar{
+
+    width:100%;
+
+    height:10px;
+
+    background:#1F2937;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin-bottom:35px;
+
+}
+
+.progress-fill{
+
+    width:10%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        #7C3AED,
+        #3B82F6
+    );
+
+    transition:.4s;
+
+}
+/* ==========================================
+   QUESTION CARD
+========================================== */
+
+.question-card{
+
+    background:#1F2937;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+}
+
+.question-card h3{
+
+    color:#7C3AED;
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+}
+
+#questionText{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    color:#FFFFFF;
+
+    font-weight:500;
+
+}
+
+/* ==========================================
+   ANSWER CARD
+========================================== */
+
+.answer-card{
+
+    background:#1F2937;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+}
+
+.answer-card h3{
+
+    color:#7C3AED;
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+}
+
+/* ==========================================
+   TEXTAREA
+========================================== */
+
+#answer{
+
+    width:100%;
+
+    min-height:220px;
+
+    resize:none;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:#111827;
+
+    color:#FFFFFF;
+
+    padding:20px;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    border:2px solid transparent;
+
+    transition:.3s;
+
+}
+
+#answer:focus{
+
+    border-color:#7C3AED;
+
+    box-shadow:0 0 0 5px rgba(124,58,237,.15);
+
+}
+
+#answer::placeholder{
+
+    color:#94A3B8;
+
+}
+
+/* ==========================================
+   ANSWER FOOTER
+========================================== */
+
+.answer-footer{
+
+    margin-top:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    color:#CBD5E1;
+
+    font-size:15px;
+
+}
+
+.answer-footer strong{
+
+    color:#FFFFFF;
+
+}
+
+.answer-footer i{
+
+    color:#7C3AED;
+
+    margin-right:6px;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+}
+
+.primary-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        #7C3AED,
+        #3B82F6
+    );
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 30px rgba(124,58,237,.35);
+
+}
+
+.primary-btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* ==========================================
+   STATUS MESSAGE
+========================================== */
+
+.status-message{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    font-size:16px;
+
+    color:#22C55E;
+
+    font-weight:600;
+
+    min-height:24px;
+
+}
+/* ==========================================
+   CARD ANIMATION
+========================================== */
+
+.interview-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.question-card,
+.answer-card{
+
+    animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ==========================================
+   LOADING BUTTON
+========================================== */
+
+.primary-btn.loading{
+
+    opacity:.8;
+
+    pointer-events:none;
+
+}
+
+.primary-btn.loading::after{
+
+    content:"";
+
+    width:18px;
+
+    height:18px;
+
+    border:2px solid rgba(255,255,255,.4);
+
+    border-top:2px solid #fff;
+
+    border-radius:50%;
+
+    animation:spin .8s linear infinite;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111827;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#7C3AED;
+
+    border-radius:20px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.interview-card{
+
+padding:30px;
+
+}
+
+.top-bar{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+
+.progress-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+
+}
+
+.button-group{
+
+justify-content:center;
+
+}
+
+.primary-btn{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.interview-container{
+
+padding:20px;
+
+}
+
+.interview-card{
+
+padding:25px;
+
+}
+
+.top-bar h1{
+
+font-size:28px;
+
+}
+
+.progress-header h2{
+
+font-size:22px;
+
+}
+
+#questionText{
+
+font-size:18px;
+
+}
+
+.answer-card{
+
+padding:20px;
+
+}
+
+#answer{
+
+min-height:180px;
+
+font-size:15px;
+
+}
+
+.answer-footer{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.interview-card{
+
+padding:18px;
+
+}
+
+.top-bar h1{
+
+font-size:24px;
+
+}
+
+.timer-box{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+.question-card h3,
+.answer-card h3{
+
+font-size:20px;
+
+}
+
+#questionText{
+
+font-size:17px;
+
+line-height:1.6;
+
+}
+
+.primary-btn{
+
+height:52px;
+
+font-size:15px;
+
+}
+
+}

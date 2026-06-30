@@ -1,0 +1,553 @@
+[
+  {
+    "id": 1,
+    "topic": "Data Analytics",
+    "difficulty": "easy",
+    "question": "Who is a Data Analyst?",
+    "expected_answer": "A Data Analyst collects, cleans, analyzes, and interprets data to help organizations make informed business decisions using statistical techniques and visualization tools.",
+    "keywords": [
+      "data analysis",
+      "business decisions",
+      "statistics",
+      "visualization",
+      "insights"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Data Analytics",
+    "difficulty": "easy",
+    "question": "What are the responsibilities of a Data Analyst?",
+    "expected_answer": "Responsibilities include collecting data, cleaning datasets, analyzing trends, creating dashboards, writing SQL queries, and communicating insights to stakeholders.",
+    "keywords": [
+      "data cleaning",
+      "SQL",
+      "dashboard",
+      "analysis",
+      "reporting"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Excel",
+    "difficulty": "easy",
+    "question": "Why is Excel important for Data Analysts?",
+    "expected_answer": "Excel is used for data cleaning, calculations, pivot tables, charts, reporting, and quick analysis of structured datasets.",
+    "keywords": [
+      "Excel",
+      "Pivot Table",
+      "charts",
+      "formulas",
+      "analysis"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "SQL",
+    "difficulty": "easy",
+    "question": "Why is SQL important for Data Analysts?",
+    "expected_answer": "SQL is used to retrieve, filter, join, aggregate, and analyze data stored in relational databases.",
+    "keywords": [
+      "SQL",
+      "database",
+      "query",
+      "join",
+      "aggregation"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Python",
+    "difficulty": "easy",
+    "question": "Why is Python widely used in Data Analytics?",
+    "expected_answer": "Python provides powerful libraries such as Pandas, NumPy, Matplotlib, and Scikit-learn for data analysis, visualization, and machine learning.",
+    "keywords": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "analysis"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Statistics",
+    "difficulty": "easy",
+    "question": "What is the difference between mean, median, and mode?",
+    "expected_answer": "Mean is the average, median is the middle value, and mode is the most frequently occurring value.",
+    "keywords": [
+      "mean",
+      "median",
+      "mode",
+      "statistics",
+      "average"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Statistics",
+    "difficulty": "easy",
+    "question": "What is standard deviation?",
+    "expected_answer": "Standard deviation measures the amount of variation or dispersion of values in a dataset.",
+    "keywords": [
+      "standard deviation",
+      "variance",
+      "spread",
+      "statistics",
+      "dispersion"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Statistics",
+    "difficulty": "medium",
+    "question": "What is variance?",
+    "expected_answer": "Variance measures how far data points are spread from the mean and is the square of the standard deviation.",
+    "keywords": [
+      "variance",
+      "statistics",
+      "spread",
+      "mean",
+      "deviation"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Probability",
+    "difficulty": "medium",
+    "question": "What is probability?",
+    "expected_answer": "Probability measures the likelihood of an event occurring, ranging from 0 to 1.",
+    "keywords": [
+      "probability",
+      "event",
+      "likelihood",
+      "statistics",
+      "chance"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Data Cleaning",
+    "difficulty": "easy",
+    "question": "What is data cleaning?",
+    "expected_answer": "Data cleaning is the process of identifying and correcting errors, duplicates, inconsistencies, and missing values in a dataset.",
+    "keywords": [
+      "data cleaning",
+      "missing values",
+      "duplicates",
+      "quality",
+      "preprocessing"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Missing Values",
+    "difficulty": "medium",
+    "question": "How do you handle missing values?",
+    "expected_answer": "Missing values can be removed, replaced using mean, median, or mode, or imputed using advanced techniques depending on the dataset.",
+    "keywords": [
+      "missing values",
+      "imputation",
+      "mean",
+      "median",
+      "preprocessing"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Outliers",
+    "difficulty": "medium",
+    "question": "What are outliers?",
+    "expected_answer": "Outliers are observations that significantly differ from other data points and may affect statistical analysis.",
+    "keywords": [
+      "outliers",
+      "IQR",
+      "box plot",
+      "statistics",
+      "anomaly"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Visualization",
+    "difficulty": "easy",
+    "question": "Why is data visualization important?",
+    "expected_answer": "Data visualization helps identify trends, patterns, and insights quickly using graphical representations.",
+    "keywords": [
+      "visualization",
+      "charts",
+      "graphs",
+      "insights",
+      "dashboard"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Power BI",
+    "difficulty": "medium",
+    "question": "What is Power BI?",
+    "expected_answer": "Power BI is a business intelligence tool used to create interactive dashboards, reports, and visualizations from multiple data sources.",
+    "keywords": [
+      "Power BI",
+      "dashboard",
+      "reports",
+      "visualization",
+      "business intelligence"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Tableau",
+    "difficulty": "medium",
+    "question": "What is Tableau?",
+    "expected_answer": "Tableau is a data visualization platform used to build interactive dashboards and analyze business data.",
+    "keywords": [
+      "Tableau",
+      "dashboard",
+      "visualization",
+      "analytics",
+      "reports"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Pandas",
+    "difficulty": "medium",
+    "question": "What is Pandas?",
+    "expected_answer": "Pandas is a Python library used for data manipulation, cleaning, transformation, and analysis using DataFrames.",
+    "keywords": [
+      "Pandas",
+      "DataFrame",
+      "Python",
+      "analysis",
+      "library"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "NumPy",
+    "difficulty": "medium",
+    "question": "What is NumPy?",
+    "expected_answer": "NumPy is a Python library used for numerical computing and efficient operations on multidimensional arrays.",
+    "keywords": [
+      "NumPy",
+      "arrays",
+      "Python",
+      "numerical",
+      "computation"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "KPIs",
+    "difficulty": "medium",
+    "question": "What are Key Performance Indicators (KPIs)?",
+    "expected_answer": "KPIs are measurable metrics used to evaluate the performance and success of a business or project.",
+    "keywords": [
+      "KPI",
+      "metrics",
+      "performance",
+      "business",
+      "measurement"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Business Analytics",
+    "difficulty": "medium",
+    "question": "What is the difference between data analysis and data analytics?",
+    "expected_answer": "Data analysis focuses on examining data to answer specific questions, while data analytics includes collecting, processing, analyzing, and interpreting data to support decision-making.",
+    "keywords": [
+      "analysis",
+      "analytics",
+      "business",
+      "insights",
+      "decision making"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "ETL",
+    "difficulty": "medium",
+    "question": "What is ETL?",
+    "expected_answer": "ETL stands for Extract, Transform, and Load. It is the process of moving data from source systems to data warehouses after cleaning and transformation.",
+    "keywords": [
+      "ETL",
+      "Extract",
+      "Transform",
+      "Load",
+      "data warehouse"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Data Warehouse",
+    "difficulty": "hard",
+    "question": "What is a Data Warehouse?",
+    "expected_answer": "A Data Warehouse is a centralized repository designed to store historical data from multiple sources for reporting and business intelligence.",
+    "keywords": [
+      "data warehouse",
+      "historical data",
+      "business intelligence",
+      "OLAP",
+      "reporting"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "expected_answer": "Supervised learning uses labeled data to make predictions, whereas unsupervised learning finds patterns in unlabeled data.",
+    "keywords": [
+      "supervised",
+      "unsupervised",
+      "machine learning",
+      "labels",
+      "clustering"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Projects",
+    "difficulty": "medium",
+    "question": "Explain a Data Analytics project you have worked on.",
+    "expected_answer": "Describe the project objective, dataset, tools used, analysis performed, visualizations created, challenges faced, and business impact using the STAR method.",
+    "keywords": [
+      "project",
+      "analysis",
+      "dashboard",
+      "STAR",
+      "business impact"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Scenario",
+    "difficulty": "hard",
+    "question": "If sales suddenly dropped by 20%, how would you investigate the issue?",
+    "expected_answer": "Analyze sales trends, compare historical data, segment by region and product, identify anomalies, validate data quality, and provide recommendations based on findings.",
+    "keywords": [
+      "sales",
+      "analysis",
+      "root cause",
+      "KPIs",
+      "business"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Behavioral",
+    "difficulty": "medium",
+    "question": "How do you explain technical findings to non-technical stakeholders?",
+    "expected_answer": "Use simple language, clear visualizations, focus on business impact, avoid technical jargon, and tailor the explanation to the audience.",
+    "keywords": [
+      "communication",
+      "stakeholders",
+      "visualization",
+      "business",
+      "presentation"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "SQL",
+    "difficulty": "medium",
+    "question": "What is the difference between INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN?",
+    "expected_answer": "INNER JOIN returns matching rows from both tables. LEFT JOIN returns all rows from the left table and matching rows from the right. RIGHT JOIN returns all rows from the right table and matching rows from the left. FULL OUTER JOIN returns all matching and non-matching rows from both tables.",
+    "keywords": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL OUTER JOIN", "SQL"]
+  },
+  {
+    "id": 27,
+    "topic": "SQL",
+    "difficulty": "medium",
+    "question": "What is the difference between WHERE and HAVING?",
+    "expected_answer": "WHERE filters rows before grouping, whereas HAVING filters groups after the GROUP BY clause has been applied.",
+    "keywords": ["WHERE", "HAVING", "GROUP BY", "filter", "SQL"]
+  },
+  {
+    "id": 28,
+    "topic": "SQL",
+    "difficulty": "hard",
+    "question": "What are Window Functions in SQL?",
+    "expected_answer": "Window functions perform calculations across a set of rows related to the current row without collapsing the result set. Examples include ROW_NUMBER(), RANK(), DENSE_RANK(), LEAD(), and LAG().",
+    "keywords": ["Window Functions", "ROW_NUMBER", "RANK", "LEAD", "LAG"]
+  },
+  {
+    "id": 29,
+    "topic": "SQL",
+    "difficulty": "hard",
+    "question": "What is a Common Table Expression (CTE)?",
+    "expected_answer": "A CTE is a temporary named result set created using the WITH clause that improves query readability and supports recursive queries.",
+    "keywords": ["CTE", "WITH", "recursive", "SQL", "query"]
+  },
+  {
+    "id": 30,
+    "topic": "SQL",
+    "difficulty": "medium",
+    "question": "What is the difference between DELETE, TRUNCATE, and DROP?",
+    "expected_answer": "DELETE removes selected rows, TRUNCATE removes all rows while keeping the table structure, and DROP removes the entire table including its structure.",
+    "keywords": ["DELETE", "TRUNCATE", "DROP", "DDL", "DML"]
+  },
+  {
+    "id": 31,
+    "topic": "Excel",
+    "difficulty": "medium",
+    "question": "What is a Pivot Table in Excel?",
+    "expected_answer": "A Pivot Table summarizes and analyzes large datasets by grouping, aggregating, and filtering data dynamically.",
+    "keywords": ["Pivot Table", "Excel", "summary", "analysis", "aggregation"]
+  },
+  {
+    "id": 32,
+    "topic": "Excel",
+    "difficulty": "medium",
+    "question": "What is the difference between VLOOKUP and XLOOKUP?",
+    "expected_answer": "VLOOKUP searches only from left to right, whereas XLOOKUP can search in any direction and offers greater flexibility.",
+    "keywords": ["VLOOKUP", "XLOOKUP", "Excel", "lookup", "functions"]
+  },
+  {
+    "id": 33,
+    "topic": "Excel",
+    "difficulty": "hard",
+    "question": "What is the difference between INDEX-MATCH and VLOOKUP?",
+    "expected_answer": "INDEX-MATCH is more flexible and efficient because it can perform lookups in any direction and handles column changes better than VLOOKUP.",
+    "keywords": ["INDEX", "MATCH", "VLOOKUP", "Excel", "lookup"]
+  },
+  {
+    "id": 34,
+    "topic": "Pandas",
+    "difficulty": "medium",
+    "question": "How do you read a CSV file using Pandas?",
+    "expected_answer": "A CSV file is read using the pandas.read_csv() function, which loads the data into a DataFrame.",
+    "keywords": ["Pandas", "read_csv", "DataFrame", "CSV", "Python"]
+  },
+  {
+    "id": 35,
+    "topic": "Pandas",
+    "difficulty": "medium",
+    "question": "What is a DataFrame in Pandas?",
+    "expected_answer": "A DataFrame is a two-dimensional labeled data structure with rows and columns used for storing and manipulating tabular data.",
+    "keywords": ["DataFrame", "Pandas", "rows", "columns", "table"]
+  },
+  {
+    "id": 36,
+    "topic": "Pandas",
+    "difficulty": "hard",
+    "question": "How do you merge two DataFrames in Pandas?",
+    "expected_answer": "DataFrames can be merged using the merge() function with different join types such as inner, left, right, and outer joins.",
+    "keywords": ["merge", "DataFrame", "join", "Pandas", "Python"]
+  },
+  {
+    "id": 37,
+    "topic": "Statistics",
+    "difficulty": "hard",
+    "question": "What is hypothesis testing?",
+    "expected_answer": "Hypothesis testing is a statistical method used to determine whether there is enough evidence to reject a null hypothesis in favor of an alternative hypothesis.",
+    "keywords": ["hypothesis", "null hypothesis", "alternative hypothesis", "statistics", "testing"]
+  },
+  {
+    "id": 38,
+    "topic": "Statistics",
+    "difficulty": "hard",
+    "question": "What is a p-value?",
+    "expected_answer": "A p-value measures the probability of observing results as extreme as the current data assuming the null hypothesis is true.",
+    "keywords": ["p-value", "statistics", "hypothesis", "significance", "testing"]
+  },
+  {
+    "id": 39,
+    "topic": "Statistics",
+    "difficulty": "medium",
+    "question": "What is correlation?",
+    "expected_answer": "Correlation measures the strength and direction of the relationship between two variables.",
+    "keywords": ["correlation", "relationship", "Pearson", "statistics", "variables"]
+  },
+  {
+    "id": 40,
+    "topic": "Power BI",
+    "difficulty": "hard",
+    "question": "What is DAX in Power BI?",
+    "expected_answer": "DAX (Data Analysis Expressions) is a formula language used to create calculated columns, measures, and custom calculations in Power BI.",
+    "keywords": ["DAX", "Power BI", "measures", "calculated columns", "formula"]
+  },
+  {
+    "id": 41,
+    "topic": "Power BI",
+    "difficulty": "medium",
+    "question": "What is data modeling in Power BI?",
+    "expected_answer": "Data modeling involves creating relationships between tables and designing an efficient schema for reporting and analysis.",
+    "keywords": ["Power BI", "relationships", "schema", "model", "tables"]
+  },
+  {
+    "id": 42,
+    "topic": "Tableau",
+    "difficulty": "medium",
+    "question": "What is the difference between Dimensions and Measures in Tableau?",
+    "expected_answer": "Dimensions are qualitative fields used for categorization, while Measures are quantitative fields used for calculations and aggregations.",
+    "keywords": ["Dimensions", "Measures", "Tableau", "categorization", "aggregation"]
+  },
+  {
+    "id": 43,
+    "topic": "Business Analytics",
+    "difficulty": "hard",
+    "question": "How would you identify the best-selling product using sales data?",
+    "expected_answer": "Aggregate sales by product, calculate total revenue or units sold, compare performance across products, and visualize the results using charts or dashboards.",
+    "keywords": ["sales", "aggregation", "dashboard", "business", "analysis"]
+  },
+  {
+    "id": 44,
+    "topic": "Business Analytics",
+    "difficulty": "hard",
+    "question": "How would you identify customer churn using historical data?",
+    "expected_answer": "Analyze customer activity, purchase frequency, retention rates, and engagement metrics to identify customers likely to stop using the service.",
+    "keywords": ["customer churn", "retention", "analysis", "business", "customers"]
+  },
+  {
+    "id": 45,
+    "topic": "Visualization",
+    "difficulty": "medium",
+    "question": "Which chart would you use to show sales trends over time?",
+    "expected_answer": "A line chart is the most appropriate visualization for showing trends over time because it clearly displays changes across continuous periods.",
+    "keywords": ["line chart", "trend", "visualization", "sales", "time series"]
+  },
+  {
+    "id": 46,
+    "topic": "Visualization",
+    "difficulty": "medium",
+    "question": "When would you use a bar chart instead of a pie chart?",
+    "expected_answer": "A bar chart is better for comparing values across categories, while a pie chart is suitable for showing proportions of a whole with a limited number of categories.",
+    "keywords": ["bar chart", "pie chart", "comparison", "visualization", "categories"]
+  },
+  {
+    "id": 47,
+    "topic": "Scenario",
+    "difficulty": "hard",
+    "question": "A dashboard shows inconsistent sales figures. How would you troubleshoot the issue?",
+    "expected_answer": "Validate the source data, check ETL processes, verify calculations, inspect filters and relationships, compare with source systems, and identify data quality issues before updating the dashboard.",
+    "keywords": ["dashboard", "ETL", "data quality", "validation", "troubleshooting"]
+  },
+  {
+    "id": 48,
+    "topic": "Projects",
+    "difficulty": "hard",
+    "question": "Describe a dashboard you created and explain the business value it provided.",
+    "expected_answer": "Explain the business problem, data sources, KPIs, visualizations, tools used, challenges, and how the dashboard helped stakeholders make better decisions.",
+    "keywords": ["dashboard", "KPIs", "Power BI", "Tableau", "business"]
+  },
+  {
+    "id": 49,
+    "topic": "Business",
+    "difficulty": "hard",
+    "question": "How would you measure the success of a marketing campaign using data?",
+    "expected_answer": "Evaluate KPIs such as conversion rate, click-through rate, customer acquisition cost, return on investment, and revenue generated compared to campaign objectives.",
+    "keywords": ["marketing", "ROI", "conversion", "CTR", "KPIs"]
+  },
+  {
+    "id": 50,
+    "topic": "Behavioral",
+    "difficulty": "medium",
+    "question": "How do you prioritize multiple analytical tasks with tight deadlines?",
+    "expected_answer": "Prioritize tasks based on business impact, urgency, stakeholder requirements, and available resources while communicating progress and risks effectively.",
+    "keywords": ["prioritization", "time management", "stakeholders", "planning", "communication"]
+  }
+
+]

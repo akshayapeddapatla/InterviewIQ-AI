@@ -1,0 +1,553 @@
+[
+  {
+    "id": 1,
+    "topic": "Variables",
+    "difficulty": "easy",
+    "question": "What is a variable in Python?",
+    "expected_answer": "A variable is a name that refers to a value stored in memory. Python creates variables dynamically without explicit type declarations.",
+    "keywords": [
+      "variable",
+      "memory",
+      "assignment",
+      "dynamic typing",
+      "value"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Data Types",
+    "difficulty": "easy",
+    "question": "What are the built-in data types in Python?",
+    "expected_answer": "Python provides int, float, complex, bool, str, list, tuple, set, dictionary, bytes, bytearray, range, and NoneType.",
+    "keywords": [
+      "int",
+      "float",
+      "string",
+      "list",
+      "dictionary"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Variables",
+    "difficulty": "easy",
+    "question": "What is dynamic typing in Python?",
+    "expected_answer": "Dynamic typing means the variable type is determined automatically at runtime and does not need explicit declaration.",
+    "keywords": [
+      "dynamic typing",
+      "runtime",
+      "variable",
+      "type",
+      "assignment"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Operators",
+    "difficulty": "easy",
+    "question": "What are the different types of operators in Python?",
+    "expected_answer": "Python supports arithmetic, comparison, logical, assignment, bitwise, identity, and membership operators.",
+    "keywords": [
+      "arithmetic",
+      "comparison",
+      "logical",
+      "assignment",
+      "membership"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Input Output",
+    "difficulty": "easy",
+    "question": "How do you take user input in Python?",
+    "expected_answer": "The input() function is used to receive input from the user as a string.",
+    "keywords": [
+      "input",
+      "user input",
+      "input()",
+      "string",
+      "console"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Control Statements",
+    "difficulty": "easy",
+    "question": "What is the difference between if, elif, and else?",
+    "expected_answer": "if checks the first condition, elif checks additional conditions, and else executes when none of the previous conditions are true.",
+    "keywords": [
+      "if",
+      "elif",
+      "else",
+      "condition",
+      "branching"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Loops",
+    "difficulty": "easy",
+    "question": "What is the difference between a for loop and a while loop?",
+    "expected_answer": "A for loop iterates over a sequence, whereas a while loop executes as long as a condition remains true.",
+    "keywords": [
+      "for",
+      "while",
+      "loop",
+      "iteration",
+      "condition"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Functions",
+    "difficulty": "easy",
+    "question": "How do you define a function in Python?",
+    "expected_answer": "Functions are defined using the def keyword followed by the function name and parameters.",
+    "keywords": [
+      "function",
+      "def",
+      "parameters",
+      "return",
+      "call"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Functions",
+    "difficulty": "easy",
+    "question": "What is the purpose of the return statement?",
+    "expected_answer": "The return statement sends a value back to the caller and terminates the function execution.",
+    "keywords": [
+      "return",
+      "function",
+      "output",
+      "caller",
+      "value"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Strings",
+    "difficulty": "easy",
+    "question": "Are Python strings mutable or immutable?",
+    "expected_answer": "Python strings are immutable, meaning they cannot be modified after creation.",
+    "keywords": [
+      "string",
+      "immutable",
+      "characters",
+      "memory",
+      "object"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Lists",
+    "difficulty": "easy",
+    "question": "What is a list in Python?",
+    "expected_answer": "A list is an ordered, mutable collection that can store elements of different data types.",
+    "keywords": [
+      "list",
+      "mutable",
+      "ordered",
+      "collection",
+      "index"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Tuples",
+    "difficulty": "easy",
+    "question": "What is the difference between a list and a tuple?",
+    "expected_answer": "Lists are mutable, whereas tuples are immutable.",
+    "keywords": [
+      "list",
+      "tuple",
+      "mutable",
+      "immutable",
+      "sequence"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Dictionary",
+    "difficulty": "easy",
+    "question": "What is a dictionary in Python?",
+    "expected_answer": "A dictionary is a mutable collection of key-value pairs with unique keys.",
+    "keywords": [
+      "dictionary",
+      "key",
+      "value",
+      "mapping",
+      "mutable"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Sets",
+    "difficulty": "easy",
+    "question": "What is a set in Python?",
+    "expected_answer": "A set is an unordered collection of unique elements.",
+    "keywords": [
+      "set",
+      "unique",
+      "unordered",
+      "collection",
+      "duplicates"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Exception Handling",
+    "difficulty": "medium",
+    "question": "What is exception handling in Python?",
+    "expected_answer": "Exception handling uses try, except, else, and finally blocks to handle runtime errors gracefully.",
+    "keywords": [
+      "try",
+      "except",
+      "finally",
+      "error",
+      "exception"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Object Oriented Programming",
+    "difficulty": "medium",
+    "question": "What is a class in Python?",
+    "expected_answer": "A class is a blueprint for creating objects that contain attributes and methods.",
+    "keywords": [
+      "class",
+      "object",
+      "attribute",
+      "method",
+      "OOP"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Object Oriented Programming",
+    "difficulty": "medium",
+    "question": "What is an object in Python?",
+    "expected_answer": "An object is an instance of a class with its own attributes and methods.",
+    "keywords": [
+      "object",
+      "instance",
+      "class",
+      "attribute",
+      "method"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Inheritance",
+    "difficulty": "medium",
+    "question": "What is inheritance in Python?",
+    "expected_answer": "Inheritance allows one class to acquire the properties and methods of another class.",
+    "keywords": [
+      "inheritance",
+      "parent",
+      "child",
+      "class",
+      "reuse"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Polymorphism",
+    "difficulty": "medium",
+    "question": "What is polymorphism in Python?",
+    "expected_answer": "Polymorphism allows the same interface or method name to behave differently for different objects.",
+    "keywords": [
+      "polymorphism",
+      "method overriding",
+      "OOP",
+      "object",
+      "interface"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Encapsulation",
+    "difficulty": "medium",
+    "question": "What is encapsulation?",
+    "expected_answer": "Encapsulation is the process of bundling data and methods together while restricting direct access to internal details.",
+    "keywords": [
+      "encapsulation",
+      "private",
+      "public",
+      "OOP",
+      "data hiding"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Modules",
+    "difficulty": "medium",
+    "question": "What is a module in Python?",
+    "expected_answer": "A module is a Python file containing reusable functions, classes, and variables that can be imported into another program.",
+    "keywords": [
+      "module",
+      "import",
+      "python file",
+      "reuse",
+      "functions"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Packages",
+    "difficulty": "medium",
+    "question": "What is a package in Python?",
+    "expected_answer": "A package is a collection of related Python modules organized in directories.",
+    "keywords": [
+      "package",
+      "module",
+      "directory",
+      "import",
+      "organization"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "File Handling",
+    "difficulty": "medium",
+    "question": "How do you open a file in Python?",
+    "expected_answer": "Files are opened using the open() function with the appropriate mode such as read, write, or append.",
+    "keywords": [
+      "open",
+      "file",
+      "read",
+      "write",
+      "append"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Decorators",
+    "difficulty": "hard",
+    "question": "What are decorators in Python?",
+    "expected_answer": "Decorators are functions that modify or extend the behavior of another function or method without changing its source code.",
+    "keywords": [
+      "decorator",
+      "wrapper",
+      "function",
+      "@",
+      "higher order"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Generators",
+    "difficulty": "hard",
+    "question": "What is the difference between a generator and a normal function?",
+    "expected_answer": "A generator uses the yield keyword to produce values lazily one at a time, while a normal function returns a value and terminates.",
+    "keywords": [
+      "generator",
+      "yield",
+      "iterator",
+      "memory efficient",
+      "lazy evaluation"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Lambda Functions",
+    "difficulty": "medium",
+    "question": "What is a lambda function in Python?",
+    "expected_answer": "A lambda function is an anonymous function defined using the lambda keyword. It is typically used for short, single-expression functions.",
+    "keywords": ["lambda", "anonymous function", "function", "expression", "map"]
+  },
+  {
+    "id": 27,
+    "topic": "Arguments",
+    "difficulty": "medium",
+    "question": "What are *args and **kwargs in Python?",
+    "expected_answer": "*args allows a function to accept any number of positional arguments, while **kwargs allows any number of keyword arguments.",
+    "keywords": ["args", "kwargs", "positional", "keyword arguments", "function"]
+  },
+  {
+    "id": 28,
+    "topic": "List Comprehension",
+    "difficulty": "medium",
+    "question": "What is list comprehension?",
+    "expected_answer": "List comprehension provides a concise way to create lists using a single expression with optional conditions.",
+    "keywords": ["list comprehension", "list", "expression", "loop", "condition"]
+  },
+  {
+    "id": 29,
+    "topic": "Dictionary Comprehension",
+    "difficulty": "medium",
+    "question": "What is dictionary comprehension?",
+    "expected_answer": "Dictionary comprehension is a concise way to create dictionaries using key-value expressions within a single line.",
+    "keywords": ["dictionary comprehension", "dictionary", "key", "value", "expression"]
+  },
+  {
+    "id": 30,
+    "topic": "Copy",
+    "difficulty": "medium",
+    "question": "What is the difference between shallow copy and deep copy?",
+    "expected_answer": "A shallow copy copies references to nested objects, whereas a deep copy creates completely independent copies of all nested objects.",
+    "keywords": ["shallow copy", "deep copy", "copy", "nested objects", "memory"]
+  },
+  {
+    "id": 31,
+    "topic": "Iterators",
+    "difficulty": "hard",
+    "question": "What is an iterator in Python?",
+    "expected_answer": "An iterator is an object that implements the __iter__() and __next__() methods to traverse elements one at a time.",
+    "keywords": ["iterator", "__iter__", "__next__", "iteration", "object"]
+  },
+  {
+    "id": 32,
+    "topic": "Generators",
+    "difficulty": "hard",
+    "question": "Why are generators more memory efficient than lists?",
+    "expected_answer": "Generators produce values one at a time using yield instead of storing all values in memory.",
+    "keywords": ["generator", "yield", "memory efficient", "lazy evaluation", "iterator"]
+  },
+  {
+    "id": 33,
+    "topic": "Map Filter Reduce",
+    "difficulty": "medium",
+    "question": "What are map(), filter(), and reduce() functions?",
+    "expected_answer": "map() transforms data, filter() selects data based on a condition, and reduce() combines elements into a single value.",
+    "keywords": ["map", "filter", "reduce", "functional programming", "lambda"]
+  },
+  {
+    "id": 34,
+    "topic": "Memory Management",
+    "difficulty": "hard",
+    "question": "How does memory management work in Python?",
+    "expected_answer": "Python manages memory automatically using reference counting and a garbage collector to reclaim unused objects.",
+    "keywords": ["memory management", "reference counting", "garbage collector", "heap", "memory"]
+  },
+  {
+    "id": 35,
+    "topic": "Garbage Collection",
+    "difficulty": "hard",
+    "question": "What is garbage collection in Python?",
+    "expected_answer": "Garbage collection automatically removes objects that are no longer referenced, freeing memory.",
+    "keywords": ["garbage collection", "memory", "reference counting", "gc", "cleanup"]
+  },
+  {
+    "id": 36,
+    "topic": "GIL",
+    "difficulty": "hard",
+    "question": "What is the Global Interpreter Lock (GIL)?",
+    "expected_answer": "The GIL allows only one thread to execute Python bytecode at a time in the CPython interpreter.",
+    "keywords": ["GIL", "threading", "CPython", "interpreter", "concurrency"]
+  },
+  {
+    "id": 37,
+    "topic": "Multithreading",
+    "difficulty": "hard",
+    "question": "What is the difference between multithreading and multiprocessing?",
+    "expected_answer": "Multithreading uses multiple threads within a single process, while multiprocessing creates separate processes with independent memory.",
+    "keywords": ["multithreading", "multiprocessing", "threads", "processes", "parallelism"]
+  },
+  {
+    "id": 38,
+    "topic": "Context Managers",
+    "difficulty": "hard",
+    "question": "What is a context manager in Python?",
+    "expected_answer": "A context manager manages resources automatically using the with statement and implements __enter__() and __exit__() methods.",
+    "keywords": ["context manager", "with", "__enter__", "__exit__", "resource management"]
+  },
+  {
+    "id": 39,
+    "topic": "Magic Methods",
+    "difficulty": "hard",
+    "question": "What are magic methods or dunder methods?",
+    "expected_answer": "Magic methods are special methods surrounded by double underscores that define object behavior, such as __init__ and __str__.",
+    "keywords": ["dunder", "magic methods", "__init__", "__str__", "special methods"]
+  },
+  {
+    "id": 40,
+    "topic": "Exception Handling",
+    "difficulty": "medium",
+    "question": "What is the difference between raise and assert?",
+    "expected_answer": "raise explicitly throws an exception, while assert is used for debugging by checking conditions.",
+    "keywords": ["raise", "assert", "exception", "debugging", "error"]
+  },
+  {
+    "id": 41,
+    "topic": "Object Oriented Programming",
+    "difficulty": "medium",
+    "question": "What is method overriding?",
+    "expected_answer": "Method overriding occurs when a child class provides its own implementation of a method already defined in the parent class.",
+    "keywords": ["method overriding", "inheritance", "polymorphism", "child class", "parent class"]
+  },
+  {
+    "id": 42,
+    "topic": "Object Oriented Programming",
+    "difficulty": "medium",
+    "question": "What is method overloading in Python?",
+    "expected_answer": "Python does not support traditional method overloading. Similar behavior can be achieved using default arguments or variable-length arguments.",
+    "keywords": ["method overloading", "default arguments", "args", "kwargs", "OOP"]
+  },
+  {
+    "id": 43,
+    "topic": "Virtual Environment",
+    "difficulty": "easy",
+    "question": "Why do we use virtual environments in Python?",
+    "expected_answer": "Virtual environments isolate project dependencies, allowing different projects to use different package versions without conflicts.",
+    "keywords": ["venv", "virtual environment", "dependencies", "packages", "isolation"]
+  },
+  {
+    "id": 44,
+    "topic": "PIP",
+    "difficulty": "easy",
+    "question": "What is pip in Python?",
+    "expected_answer": "pip is Python's package manager used to install, upgrade, and remove third-party libraries.",
+    "keywords": ["pip", "package manager", "install", "libraries", "packages"]
+  },
+  {
+    "id": 45,
+    "topic": "Modules",
+    "difficulty": "medium",
+    "question": "What is the difference between a module and a package?",
+    "expected_answer": "A module is a single Python file, whereas a package is a directory containing multiple related modules.",
+    "keywords": ["module", "package", "python file", "directory", "import"]
+  },
+  {
+    "id": 46,
+    "topic": "Async Programming",
+    "difficulty": "hard",
+    "question": "What are async and await in Python?",
+    "expected_answer": "async defines asynchronous functions, and await pauses execution until an asynchronous task completes.",
+    "keywords": ["async", "await", "coroutines", "asynchronous", "event loop"]
+  },
+  {
+    "id": 47,
+    "topic": "Decorators",
+    "difficulty": "hard",
+    "question": "Why are decorators used in Python?",
+    "expected_answer": "Decorators extend or modify the behavior of functions or methods without changing their original source code.",
+    "keywords": ["decorators", "wrapper", "function", "reuse", "behavior"]
+  },
+  {
+    "id": 48,
+    "topic": "Serialization",
+    "difficulty": "medium",
+    "question": "What is pickling and unpickling in Python?",
+    "expected_answer": "Pickling converts Python objects into a byte stream, while unpickling reconstructs the objects from that byte stream.",
+    "keywords": ["pickle", "serialization", "deserialization", "object", "byte stream"]
+  },
+  {
+    "id": 49,
+    "topic": "Coding",
+    "difficulty": "hard",
+    "question": "How would you optimize a slow Python program?",
+    "expected_answer": "Identify bottlenecks using profiling tools, optimize algorithms, use efficient data structures, minimize unnecessary computations, and consider multiprocessing or caching where appropriate.",
+    "keywords": ["optimization", "profiling", "algorithms", "performance", "caching"]
+  },
+  {
+    "id": 50,
+    "topic": "Best Practices",
+    "difficulty": "medium",
+    "question": "What are some Python coding best practices?",
+    "expected_answer": "Follow PEP 8 guidelines, write readable code, use meaningful variable names, handle exceptions properly, write modular code, and include tests and documentation.",
+    "keywords": ["PEP8", "readability", "documentation", "testing", "best practices"]
+  }
+
+]

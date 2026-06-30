@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Report | InterviewIQ-AI</title>
+
+    <link rel="icon" href="assets/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/final.css">
+</head>
+
+<body>
+    <div class="dashboard">
+
+        <!-- =========================
+             HEADER
+        ========================= -->
+        <div class="dashboard-header">
+            <h1>Interview Report</h1>
+            <p>AI Powered Performance Analysis</p>
+        </div>
+
+        <!-- =========================
+             CANDIDATE INFO
+        ========================= -->
+        <div class="candidate-card">
+            <div class="info-item">
+                <span>Candidate</span>
+                <h3 id="candidateName">Loading...</h3>
+            </div>
+
+            <div class="info-item">
+                <span>Role</span>
+                <h3 id="role">Loading...</h3>
+            </div>
+
+            <div class="info-item">
+                <span>Difficulty</span>
+                <h3 id="difficulty">Loading...</h3>
+            </div>
+
+            <div class="info-item">
+                <span>Questions</span>
+                <h3 id="questionsAnswered">0</h3>
+            </div>
+        </div>
+
+        <!-- =========================
+             SCORE CARDS
+        ========================= -->
+        <div class="cards">
+            <div class="card">
+                <h2 id="overallScore">0%</h2>
+                <span>Overall Score</span>
+            </div>
+
+            <div class="card">
+                <h2 id="recommendation">Excellent</h2>
+                <span>Suggestions</span>
+            </div>
+
+            <div class="card">
+                <h2>★★★★★</h2>
+                <span>AI Evaluation</span>
+            </div>
+        </div>
+
+        <!-- =========================
+             CHARTS
+        ========================= -->
+        <div class="charts">
+            <div class="chart-card">
+                <h2>Performance Overview</h2>
+                <canvas id="pieChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h2>Topic Analysis</h2>
+                <canvas id="barChart"></canvas>
+            </div>
+        </div>
+
+        <!-- =========================
+             ANALYSIS
+        ========================= -->
+        <div class="analysis">
+            <div class="box">
+                <h2>Strengths</h2>
+                <ul id="strengths"></ul>
+            </div>
+
+            <div class="box">
+                <h2>Areas for Improvement</h2>
+                <ul id="weakness"></ul>
+            </div>
+        </div>
+
+        <!-- =========================
+             BUTTONS
+        ========================= -->
+        <div class="buttons">
+            <button id="restartBtn" class="primary-btn">
+                <i class="fa-solid fa-rotate-right"></i>
+                Restart Interview
+            </button>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/final.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,257 @@
+/* ==========================================
+   AI LOADING PAGE
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:linear-gradient(
+        135deg,
+        #050816,
+        #070B1D,
+        #111827
+    );
+
+    color:white;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.loading-container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.loading-card{
+
+    width:100%;
+    max-width:600px;
+
+    background:#111827;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 25px 60px rgba(0,0,0,.45);
+
+}
+
+.logo{
+
+    width:90px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+}
+
+.loading-card h1{
+
+    font-size:38px;
+
+    margin-bottom:15px;
+
+}
+
+.loading-card p{
+
+    color:#CBD5E1;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* ===============================
+   LOADER
+================================ */
+
+.loader{
+
+    width:80px;
+
+    height:80px;
+
+    margin:35px auto;
+
+    border-radius:50%;
+
+    border:8px solid rgba(255,255,255,.15);
+
+    border-top:8px solid #7C3AED;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    100%{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* ===============================
+   STEPS
+================================ */
+
+.steps{
+
+    margin-top:30px;
+
+    text-align:left;
+
+}
+
+.step{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px 20px;
+
+    margin-bottom:15px;
+
+    border-radius:12px;
+
+    background:#1F2937;
+
+    font-size:16px;
+
+    animation:fadeUp .8s ease;
+
+}
+
+.step span{
+
+    color:#22C55E;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:768px){
+
+.loading-card{
+
+padding:30px;
+
+}
+
+.loading-card h1{
+
+font-size:30px;
+
+}
+
+.loading-card p{
+
+font-size:16px;
+
+}
+
+.logo{
+
+width:70px;
+
+}
+
+.loader{
+
+width:60px;
+height:60px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.loading-card{
+
+padding:20px;
+
+}
+
+.loading-card h1{
+
+font-size:24px;
+
+}
+
+.step{
+
+font-size:14px;
+
+padding:12px;
+
+}
+
+}

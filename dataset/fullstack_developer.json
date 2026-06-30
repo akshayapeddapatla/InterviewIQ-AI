@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "topic": "HTML",
+    "difficulty": "easy",
+    "question": "What is HTML?",
+    "expected_answer": "HTML (HyperText Markup Language) is the standard markup language used to structure web pages using elements and tags.",
+    "keywords": [
+      "HTML",
+      "markup",
+      "elements",
+      "tags",
+      "web page"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "HTML",
+    "difficulty": "easy",
+    "question": "What is the difference between HTML and HTML5?",
+    "expected_answer": "HTML5 introduced semantic tags, multimedia support, local storage, canvas, geolocation, and improved APIs compared to earlier HTML versions.",
+    "keywords": [
+      "HTML5",
+      "semantic",
+      "canvas",
+      "audio",
+      "video"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "CSS",
+    "difficulty": "easy",
+    "question": "What are the different ways to apply CSS?",
+    "expected_answer": "CSS can be applied using inline styles, internal style sheets, and external style sheets.",
+    "keywords": [
+      "inline",
+      "internal",
+      "external",
+      "stylesheet",
+      "CSS"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "CSS",
+    "difficulty": "easy",
+    "question": "What is the CSS Box Model?",
+    "expected_answer": "The CSS Box Model consists of content, padding, border, and margin, which together determine an element's size and spacing.",
+    "keywords": [
+      "content",
+      "padding",
+      "border",
+      "margin",
+      "box model"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "CSS",
+    "difficulty": "easy",
+    "question": "What is the difference between Flexbox and Grid?",
+    "expected_answer": "Flexbox is designed for one-dimensional layouts, while CSS Grid is designed for two-dimensional layouts with rows and columns.",
+    "keywords": [
+      "Flexbox",
+      "Grid",
+      "layout",
+      "rows",
+      "columns"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "JavaScript",
+    "difficulty": "easy",
+    "question": "What is JavaScript?",
+    "expected_answer": "JavaScript is a high-level scripting language used to create interactive and dynamic web applications.",
+    "keywords": [
+      "JavaScript",
+      "dynamic",
+      "browser",
+      "scripting",
+      "web"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "JavaScript",
+    "difficulty": "easy",
+    "question": "What is the difference between var, let, and const?",
+    "expected_answer": "var is function-scoped, let is block-scoped and mutable, while const is block-scoped and cannot be reassigned.",
+    "keywords": [
+      "var",
+      "let",
+      "const",
+      "scope",
+      "hoisting"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "JavaScript",
+    "difficulty": "medium",
+    "question": "What are closures in JavaScript?",
+    "expected_answer": "A closure is a function that remembers and can access variables from its outer lexical scope even after the outer function has returned.",
+    "keywords": [
+      "closure",
+      "scope",
+      "lexical",
+      "function",
+      "memory"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "JavaScript",
+    "difficulty": "medium",
+    "question": "What is the difference between == and ===?",
+    "expected_answer": "== compares values after type conversion, whereas === compares both value and type without type coercion.",
+    "keywords": [
+      "==",
+      "===",
+      "comparison",
+      "type coercion",
+      "strict equality"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "DOM",
+    "difficulty": "medium",
+    "question": "What is the DOM?",
+    "expected_answer": "The Document Object Model (DOM) is a tree-like representation of an HTML document that JavaScript can manipulate dynamically.",
+    "keywords": [
+      "DOM",
+      "document",
+      "HTML",
+      "JavaScript",
+      "tree"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "React",
+    "difficulty": "medium",
+    "question": "What is React?",
+    "expected_answer": "React is a JavaScript library used to build reusable, component-based user interfaces for web applications.",
+    "keywords": [
+      "React",
+      "components",
+      "UI",
+      "virtual DOM",
+      "library"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "React",
+    "difficulty": "medium",
+    "question": "What is the Virtual DOM?",
+    "expected_answer": "The Virtual DOM is a lightweight copy of the real DOM used by React to efficiently update only the changed elements.",
+    "keywords": [
+      "Virtual DOM",
+      "React",
+      "diffing",
+      "rendering",
+      "performance"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "React",
+    "difficulty": "medium",
+    "question": "What are React Hooks?",
+    "expected_answer": "Hooks are functions such as useState and useEffect that allow functional components to use state and lifecycle features.",
+    "keywords": [
+      "Hooks",
+      "useState",
+      "useEffect",
+      "React",
+      "functional components"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Node.js",
+    "difficulty": "medium",
+    "question": "What is Node.js?",
+    "expected_answer": "Node.js is a JavaScript runtime built on Chrome's V8 engine that allows JavaScript to run on the server side.",
+    "keywords": [
+      "Node.js",
+      "V8",
+      "runtime",
+      "server",
+      "JavaScript"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Express.js",
+    "difficulty": "medium",
+    "question": "What is Express.js?",
+    "expected_answer": "Express.js is a minimal and flexible Node.js framework used to build web applications and REST APIs.",
+    "keywords": [
+      "Express",
+      "Node.js",
+      "REST API",
+      "middleware",
+      "routing"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "REST API",
+    "difficulty": "medium",
+    "question": "What is a REST API?",
+    "expected_answer": "REST API is an architectural style that uses HTTP methods like GET, POST, PUT, DELETE, and PATCH to perform operations on resources.",
+    "keywords": [
+      "REST",
+      "GET",
+      "POST",
+      "PUT",
+      "DELETE"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Authentication",
+    "difficulty": "hard",
+    "question": "What is JWT authentication?",
+    "expected_answer": "JWT (JSON Web Token) is a token-based authentication mechanism that securely transmits user identity between client and server.",
+    "keywords": [
+      "JWT",
+      "authentication",
+      "token",
+      "authorization",
+      "security"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Database",
+    "difficulty": "medium",
+    "question": "What is the difference between SQL and NoSQL databases?",
+    "expected_answer": "SQL databases are relational and use structured tables, whereas NoSQL databases store unstructured or semi-structured data with flexible schemas.",
+    "keywords": [
+      "SQL",
+      "NoSQL",
+      "relational",
+      "MongoDB",
+      "schema"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "MongoDB",
+    "difficulty": "medium",
+    "question": "What is MongoDB?",
+    "expected_answer": "MongoDB is a NoSQL document database that stores data in BSON documents with flexible schemas.",
+    "keywords": [
+      "MongoDB",
+      "NoSQL",
+      "BSON",
+      "documents",
+      "collections"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Git",
+    "difficulty": "easy",
+    "question": "What is Git?",
+    "expected_answer": "Git is a distributed version control system used to track changes in source code and collaborate with other developers.",
+    "keywords": [
+      "Git",
+      "version control",
+      "repository",
+      "commit",
+      "branch"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "GitHub",
+    "difficulty": "easy",
+    "question": "What is the difference between Git and GitHub?",
+    "expected_answer": "Git is a version control system, while GitHub is a cloud platform that hosts Git repositories and enables collaboration.",
+    "keywords": [
+      "Git",
+      "GitHub",
+      "repository",
+      "hosting",
+      "collaboration"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Deployment",
+    "difficulty": "medium",
+    "question": "How do you deploy a full stack application?",
+    "expected_answer": "Deploy the frontend to platforms like Vercel or Netlify, deploy the backend to cloud platforms, configure the database, and set environment variables.",
+    "keywords": [
+      "deployment",
+      "Vercel",
+      "Netlify",
+      "backend",
+      "environment variables"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Security",
+    "difficulty": "hard",
+    "question": "What is Cross-Site Scripting (XSS) and how can you prevent it?",
+    "expected_answer": "XSS is an attack that injects malicious scripts into web pages. It can be prevented by sanitizing inputs, escaping outputs, and using Content Security Policy.",
+    "keywords": [
+      "XSS",
+      "security",
+      "sanitization",
+      "escaping",
+      "CSP"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Security",
+    "difficulty": "hard",
+    "question": "What is Cross-Site Request Forgery (CSRF)?",
+    "expected_answer": "CSRF tricks authenticated users into performing unintended actions. It can be prevented using CSRF tokens, SameSite cookies, and proper validation.",
+    "keywords": [
+      "CSRF",
+      "security",
+      "token",
+      "cookies",
+      "authentication"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Projects",
+    "difficulty": "hard",
+    "question": "Explain a full stack project you have developed.",
+    "expected_answer": "Describe the project's objective, architecture, frontend, backend, database, APIs, challenges faced, and your specific contributions using the STAR method.",
+    "keywords": [
+      "project",
+      "architecture",
+      "frontend",
+      "backend",
+      "database"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "React",
+    "difficulty": "medium",
+    "question": "What is React Router?",
+    "expected_answer": "React Router is a routing library that enables navigation between different pages or components in a React application without reloading the page.",
+    "keywords": [
+      "React Router",
+      "routing",
+      "navigation",
+      "SPA",
+      "Route"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "React",
+    "difficulty": "medium",
+    "question": "What is the difference between state and props in React?",
+    "expected_answer": "State is managed within a component and can change over time, while props are read-only values passed from a parent component.",
+    "keywords": [
+      "state",
+      "props",
+      "component",
+      "React",
+      "data flow"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "React",
+    "difficulty": "medium",
+    "question": "What is useEffect() in React?",
+    "expected_answer": "useEffect is a Hook used to perform side effects such as API calls, event listeners, and timers after rendering.",
+    "keywords": [
+      "useEffect",
+      "Hooks",
+      "API",
+      "side effects",
+      "React"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "React",
+    "difficulty": "hard",
+    "question": "What is the purpose of useMemo()?",
+    "expected_answer": "useMemo memoizes computed values to avoid unnecessary recalculations and improve application performance.",
+    "keywords": [
+      "useMemo",
+      "performance",
+      "memoization",
+      "optimization",
+      "React"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "React",
+    "difficulty": "hard",
+    "question": "What is useCallback()?",
+    "expected_answer": "useCallback memoizes functions to prevent unnecessary re-creation during component re-renders.",
+    "keywords": [
+      "useCallback",
+      "memoization",
+      "performance",
+      "Hooks",
+      "React"
+    ]
+  },
+  {
+    "id": 31,
+    "topic": "React",
+    "difficulty": "medium",
+    "question": "What is Context API?",
+    "expected_answer": "Context API provides a way to share data globally between components without prop drilling.",
+    "keywords": [
+      "Context API",
+      "global state",
+      "React",
+      "provider",
+      "consumer"
+    ]
+  },
+  {
+    "id": 32,
+    "topic": "Redux",
+    "difficulty": "hard",
+    "question": "What is Redux and why is it used?",
+    "expected_answer": "Redux is a predictable state management library used to manage application-wide state in large React applications.",
+    "keywords": [
+      "Redux",
+      "store",
+      "actions",
+      "reducers",
+      "state management"
+    ]
+  },
+  {
+    "id": 33,
+    "topic": "JavaScript",
+    "difficulty": "hard",
+    "question": "Explain the JavaScript Event Loop.",
+    "expected_answer": "The Event Loop continuously checks the call stack and callback queue to execute asynchronous operations without blocking the main thread.",
+    "keywords": [
+      "event loop",
+      "call stack",
+      "callback queue",
+      "async",
+      "JavaScript"
+    ]
+  },
+  {
+    "id": 34,
+    "topic": "JavaScript",
+    "difficulty": "medium",
+    "question": "What is the difference between synchronous and asynchronous programming?",
+    "expected_answer": "Synchronous code executes sequentially, while asynchronous code allows other operations to continue while waiting for long-running tasks.",
+    "keywords": [
+      "synchronous",
+      "asynchronous",
+      "async",
+      "blocking",
+      "non-blocking"
+    ]
+  },
+  {
+    "id": 35,
+    "topic": "JavaScript",
+    "difficulty": "medium",
+    "question": "What are Promises in JavaScript?",
+    "expected_answer": "A Promise represents the eventual completion or failure of an asynchronous operation and its resulting value.",
+    "keywords": [
+      "Promise",
+      "then",
+      "catch",
+      "finally",
+      "async"
+    ]
+  },
+  {
+    "id": 36,
+    "topic": "JavaScript",
+    "difficulty": "medium",
+    "question": "What are async and await?",
+    "expected_answer": "async declares an asynchronous function, while await pauses execution until a Promise is resolved or rejected.",
+    "keywords": [
+      "async",
+      "await",
+      "Promise",
+      "JavaScript",
+      "asynchronous"
+    ]
+  },
+  {
+    "id": 37,
+    "topic": "Node.js",
+    "difficulty": "medium",
+    "question": "What is middleware in Express.js?",
+    "expected_answer": "Middleware functions execute during the request-response cycle to process requests, modify responses, or perform tasks such as authentication and logging.",
+    "keywords": [
+      "middleware",
+      "Express",
+      "request",
+      "response",
+      "authentication"
+    ]
+  },
+  {
+    "id": 38,
+    "topic": "Node.js",
+    "difficulty": "hard",
+    "question": "Explain the request-response lifecycle in Express.js.",
+    "expected_answer": "A client sends a request to the Express server, middleware processes it, route handlers generate a response, and the server sends the response back to the client.",
+    "keywords": [
+      "Express",
+      "request",
+      "response",
+      "middleware",
+      "routing"
+    ]
+  },
+  {
+    "id": 39,
+    "topic": "MongoDB",
+    "difficulty": "medium",
+    "question": "What is Mongoose and why is it used?",
+    "expected_answer": "Mongoose is an Object Data Modeling (ODM) library for MongoDB and Node.js. It provides schema validation, middleware, and an easier way to interact with MongoDB collections.",
+    "keywords": [
+      "mongoose",
+      "mongodb",
+      "ODM",
+      "schema",
+      "validation"
+    ]
+  },
+  {
+    "id": 40,
+    "topic": "MongoDB",
+    "difficulty": "hard",
+    "question": "What is the Aggregation Framework in MongoDB?",
+    "expected_answer": "The Aggregation Framework processes data through stages such as $match, $group, $project, $sort, and $lookup to perform complex data analysis and transformations.",
+    "keywords": [
+      "aggregation",
+      "$match",
+      "$group",
+      "$lookup",
+      "pipeline"
+    ]
+  },
+  {
+    "id": 41,
+    "topic": "Authentication",
+    "difficulty": "hard",
+    "question": "How does JWT authentication work?",
+    "expected_answer": "After successful login, the server generates a signed JWT containing user information. The client sends this token with future requests, and the server validates it before granting access.",
+    "keywords": [
+      "JWT",
+      "authentication",
+      "token",
+      "authorization",
+      "security"
+    ]
+  },
+  {
+    "id": 42,
+    "topic": "Authentication",
+    "difficulty": "hard",
+    "question": "What is the difference between authentication and authorization?",
+    "expected_answer": "Authentication verifies the identity of a user, while authorization determines what resources and actions the authenticated user is allowed to access.",
+    "keywords": [
+      "authentication",
+      "authorization",
+      "security",
+      "identity",
+      "permissions"
+    ]
+  },
+  {
+    "id": 43,
+    "topic": "Docker",
+    "difficulty": "medium",
+    "question": "What is Docker and why is it used in Full Stack development?",
+    "expected_answer": "Docker is a containerization platform that packages applications and their dependencies into portable containers, ensuring consistent environments across development, testing, and production.",
+    "keywords": [
+      "docker",
+      "containers",
+      "deployment",
+      "virtualization",
+      "environment"
+    ]
+  },
+  {
+    "id": 44,
+    "topic": "Caching",
+    "difficulty": "hard",
+    "question": "What is Redis and why is it used?",
+    "expected_answer": "Redis is an in-memory data store commonly used for caching, session management, real-time analytics, and improving application performance.",
+    "keywords": [
+      "Redis",
+      "cache",
+      "session",
+      "performance",
+      "in-memory"
+    ]
+  },
+  {
+    "id": 45,
+    "topic": "WebSockets",
+    "difficulty": "hard",
+    "question": "What is the difference between HTTP and WebSockets?",
+    "expected_answer": "HTTP follows a request-response model, whereas WebSockets provide a persistent, bidirectional connection for real-time communication.",
+    "keywords": [
+      "HTTP",
+      "WebSocket",
+      "real-time",
+      "bidirectional",
+      "connection"
+    ]
+  },
+  {
+    "id": 46,
+    "topic": "CI/CD",
+    "difficulty": "medium",
+    "question": "What is CI/CD?",
+    "expected_answer": "CI/CD stands for Continuous Integration and Continuous Deployment/Delivery. It automates code integration, testing, and deployment to deliver software faster and more reliably.",
+    "keywords": [
+      "CI",
+      "CD",
+      "automation",
+      "deployment",
+      "pipeline"
+    ]
+  },
+  {
+    "id": 47,
+    "topic": "Performance",
+    "difficulty": "hard",
+    "question": "How would you improve the performance of a Full Stack application?",
+    "expected_answer": "Optimize database queries, implement caching, minimize API calls, compress assets, lazy load components, optimize images, and use CDN and code splitting where appropriate.",
+    "keywords": [
+      "performance",
+      "optimization",
+      "lazy loading",
+      "caching",
+      "CDN"
+    ]
+  },
+  {
+    "id": 48,
+    "topic": "Microservices",
+    "difficulty": "hard",
+    "question": "What are Microservices and how do they differ from a Monolithic architecture?",
+    "expected_answer": "Microservices divide an application into independent services that communicate through APIs, while a monolithic architecture keeps all functionality in a single deployable application.",
+    "keywords": [
+      "microservices",
+      "monolithic",
+      "API",
+      "scalability",
+      "architecture"
+    ]
+  },
+  {
+    "id": 49,
+    "topic": "System Design",
+    "difficulty": "hard",
+    "question": "How would you design a scalable Full Stack application?",
+    "expected_answer": "Use a modular frontend, REST or GraphQL APIs, load balancing, scalable databases, caching, authentication, monitoring, logging, and cloud deployment with containerization.",
+    "keywords": [
+      "system design",
+      "scalability",
+      "load balancing",
+      "cloud",
+      "architecture"
+    ]
+  },
+  {
+    "id": 50,
+    "topic": "Project",
+    "difficulty": "hard",
+    "question": "Explain a Full Stack project you have developed, including the technologies used, challenges faced, and how you solved them.",
+    "expected_answer": "Describe the project objective, frontend technologies, backend framework, database, authentication, deployment, major technical challenges, your solutions, and the project outcome using the STAR method.",
+    "keywords": [
+      "project",
+      "React",
+      "Node.js",
+      "MongoDB",
+      "problem solving"
+    ]
+  }
+]
