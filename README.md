@@ -287,7 +287,7 @@ POST /report/final
 
 # 👨‍💻 Author
 
-**Saketh Garlapati**
+**Akshaya Peddapatla**
 
 Department of Computer Science and Engineering (Data Science)
 
